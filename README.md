@@ -5,8 +5,8 @@ itself on a schedule, pulls fresh jobs around Paris (Île-de-France), scores
 them against her CV and shows the best matches with a plain-French "why this
 suits you" line.
 
-- Live: https://saadlakr.github.io/petit-coin-a-toi-7k3f/
-- Repo: https://github.com/Saadlakr/petit-coin-a-toi-7k3f
+- Live: https://saadlakr.github.io/linas-internship-7k3f/
+- Repo: https://github.com/Saadlakr/linas-internship-7k3f
 
 ## How it works
 
