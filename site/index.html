@@ -191,7 +191,7 @@ body.locked { overflow: hidden; }
       Profil
     </button>
     <div class="side-foot">
-      <div>Mise à jour<br><strong>2026-12-22T03:15+00:00</strong></div>
+      <div>Mise à jour<br><strong>2026-12-22T06:14+00:00</strong></div>
       <div>Paris / Île-de-France</div>
     </div>
   </aside>
@@ -486,7 +486,7 @@ body.locked { overflow: hidden; }
   // init
   $('#laneFilters').innerHTML = ['Toutes', ...LANES].map((l, i) =>
     `<button type="button" class="track-chip" data-lane="${esc(l === 'Toutes' ? '' : l)}" aria-pressed="${i === 0}">${esc(l)}</button>`).join('');
-  const updated = new Date('2026-12-22T03:15+00:00');
+  const updated = new Date('2026-12-22T06:14+00:00');
   const label = isNaN(updated) ? "aujourd'hui" : updated.toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   $('#updatedMeta').textContent = 'Mise à jour ' + label;
   document.querySelector('.side-foot strong') && (document.querySelector('.side-foot strong').textContent = label);
