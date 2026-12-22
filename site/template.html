@@ -1,310 +1,189 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17191c">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#fff6f8">
-<title>Le coin carrière de Lina</title>
+<title>Lina's Internship</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #fff6f8;
-    --bg-soft: #ffeef4;
-    --card: #ffffff;
-    --ink: #4a2433;
-    --muted: #9c7484;
-    --line: #f7dbe6;
-    --pink: #f7a8c4;
-    --pink-strong: #e26593;
-    --pink-soft: #ffd9e6;
-    --pink-whisper: #fff0f5;
-    --lav: #c9b8f0;
-    --mint: #9fd4c4;
-    --peach: #f2c48d;
-    --shadow: 0 10px 30px rgba(226, 101, 147, .10);
-    --shadow-soft: 0 4px 14px rgba(226, 101, 147, .08);
-    --radius: 20px;
-    --serif: "Fraunces", Georgia, "Times New Roman", serif;
-    --sans: "Karla", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    font-family: var(--sans);
-    color: var(--ink);
-    background: var(--bg);
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-  }
-  .blob { position: fixed; border-radius: 50%; filter: blur(70px); opacity: .5; pointer-events: none; z-index: 0; }
-  .blob.b1 { width: 340px; height: 340px; background: #ffd3e2; top: -120px; right: -80px; }
-  .blob.b2 { width: 260px; height: 260px; background: #efe3ff; top: 30%; left: -140px; }
-  .blob.b3 { width: 300px; height: 300px; background: #ffe9d6; bottom: -100px; right: -60px; }
-  .wrap { position: relative; z-index: 1; max-width: 980px; margin: 0 auto; padding: 0 20px 80px; }
-
-  /* ---------- header ---------- */
-  header { padding: 56px 0 20px; }
-  .eyebrow { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--muted); }
-  h1 { font-family: var(--serif); font-size: clamp(2.6rem, 7vw, 4rem); font-weight: 600; margin: .1em 0 .05em; line-height: 1.05; }
-  h1 .heart { color: var(--pink-strong); font-size: .7em; vertical-align: .25em; }
-  .squiggle { display: block; margin: -4px 0 12px; color: var(--pink); }
-  .hero-sub { margin: 0; color: var(--muted); max-width: 46ch; }
-  .updated { margin: 14px 0 0; font-size: .8rem; color: var(--muted); }
-  .updated strong { color: var(--pink-strong); font-weight: 500; }
-
-  /* ---------- tabs ---------- */
-  nav.tabs {
-    position: sticky; top: 0; z-index: 20;
-    display: flex; gap: 6px; overflow-x: auto;
-    padding: 12px 0; margin: 8px 0 24px;
-    background: linear-gradient(var(--bg) 70%, rgba(255,246,248,0));
-    -webkit-overflow-scrolling: touch;
-  }
-  nav.tabs::-webkit-scrollbar { display: none; }
-  .tab {
-    border: 1px solid transparent; background: transparent; color: var(--muted);
-    padding: 9px 16px; border-radius: 999px; font: inherit; font-size: .9rem; font-weight: 500;
-    cursor: pointer; white-space: nowrap; transition: all .18s ease; display: inline-flex; align-items: center; gap: 7px;
-  }
-  .tab:hover { color: var(--ink); }
-  .tab.active { background: var(--card); color: var(--ink); border-color: var(--line); box-shadow: var(--shadow-soft); }
-  .tab .count {
-    font-size: .72rem; background: var(--pink-soft); color: var(--pink-strong);
-    border-radius: 999px; padding: 1px 7px; font-weight: 600;
-  }
-  .tab .count:empty { display: none; }
-
-  /* ---------- toolbar ---------- */
-  .greeting { font-family: var(--serif); font-size: 1.35rem; margin: 4px 0 18px; }
-  .greeting span { color: var(--pink-strong); }
-  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; align-items: center; }
-  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
-  .chip {
-    border: 1px solid var(--line); background: var(--card); color: var(--muted);
-    padding: 6px 13px; border-radius: 999px; font: inherit; font-size: .8rem; cursor: pointer;
-    transition: all .15s ease;
-  }
-  .chip:hover { border-color: var(--pink); color: var(--ink); }
-  .chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
-  .toolbar input[type="search"], .toolbar select {
-    border: 1px solid var(--line); background: var(--card); color: var(--ink);
-    border-radius: 12px; padding: 9px 13px; font: inherit; font-size: .85rem; outline: none;
-  }
-  .toolbar input[type="search"] { flex: 1 1 200px; min-width: 150px; }
-  .toolbar input[type="search"]:focus, .toolbar select:focus { border-color: var(--pink); box-shadow: 0 0 0 3px var(--pink-whisper); }
-
-  /* ---------- job cards ---------- */
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
-  .job {
-    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 20px; box-shadow: var(--shadow-soft); display: flex; flex-direction: column; gap: 12px;
-    transition: transform .18s ease, box-shadow .18s ease;
-  }
-  .job:hover { box-shadow: var(--shadow); border-color: var(--pink); }
-  .job.featured {
-    grid-column: 1 / -1; padding: 26px;
-    background: linear-gradient(115deg, #fff 55%, var(--pink-whisper));
-    border-color: var(--pink-soft);
-  }
-  .job.featured .ring { flex-basis: 64px; width: 64px; height: 64px; }
-  .job.featured .ring span { font-size: 1rem; }
-  .job.featured .job-title h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
-  .featured-label { margin: 0 0 3px; font-family: var(--serif); font-style: italic; font-size: .85rem; color: var(--pink-strong); }
-  .job-head { display: flex; gap: 12px; align-items: flex-start; }
-  .ring {
-    --p: 0; --c: var(--pink-strong);
-    position: relative; flex: 0 0 52px; width: 52px; height: 52px; border-radius: 50%;
-    background: conic-gradient(var(--c) calc(var(--p) * 1%), var(--pink-whisper) 0);
-    display: grid; place-items: center;
-  }
-  .ring::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--card); }
-  .ring span { position: relative; font-size: .8rem; font-weight: 600; color: var(--ink); }
-  .job-title { flex: 1; min-width: 0; }
-  .job-title h3 { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
-  .job-company { margin: 2px 0 0; font-size: .85rem; color: var(--muted); }
-  .icon-btn {
-    border: none; background: transparent; font-size: 1.25rem; cursor: pointer; color: var(--pink);
-    padding: 2px 6px; border-radius: 50%; transition: transform .15s ease, color .15s ease; line-height: 1;
-  }
-  .icon-btn:hover { transform: scale(1.15); }
-  .icon-btn.on { color: var(--pink-strong); }
-  .icon-btn.pop { animation: pop .3s ease; }
-  @keyframes pop { 50% { transform: scale(1.45); } }
-  .meta { display: flex; flex-wrap: wrap; gap: 6px; }
-  .pill {
-    font-size: .72rem; padding: 3px 10px; border-radius: 999px;
-    background: var(--pink-whisper); color: var(--muted); border: 1px solid transparent; white-space: nowrap;
-  }
-  .pill.lane { color: var(--ink); background: color-mix(in srgb, var(--lane) 22%, white); }
-  .pill.new { background: var(--pink-soft); color: var(--pink-strong); font-weight: 600; }
-  .reasons { display: flex; flex-wrap: wrap; gap: 5px; }
-  .reason { font-size: .72rem; color: var(--pink-strong); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; }
-  .reason::before { content: "✿ "; font-size: .7em; }
-  .job-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
-  .btn {
-    font: inherit; font-size: .82rem; font-weight: 500; border-radius: 11px; padding: 8px 14px;
-    cursor: pointer; border: 1px solid transparent; text-decoration: none; transition: all .15s ease;
-    display: inline-flex; align-items: center; gap: 6px;
-  }
-  .btn.primary { background: var(--ink); color: #fff; }
-  .btn.primary:hover { background: var(--pink-strong); }
-  .btn.ghost { background: transparent; color: var(--muted); border-color: var(--line); }
-  .btn.ghost:hover { border-color: var(--pink); color: var(--ink); }
-  .btn.ghost.on { background: var(--pink-soft); color: var(--pink-strong); border-color: var(--pink-soft); }
-  .btn.small { padding: 6px 10px; font-size: .76rem; }
-
-  /* ---------- applications ---------- */
-  .board { display: grid; grid-template-columns: repeat(5, minmax(200px, 1fr)); gap: 12px; overflow-x: auto; padding-bottom: 10px; }
-  @media (max-width: 860px) { .board { grid-template-columns: repeat(5, 230px); } }
-  .col { background: var(--bg-soft); border-radius: 16px; padding: 12px; min-height: 120px; }
-  .col h4 { margin: 2px 4px 10px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; }
-  .col h4 .n { color: var(--pink-strong); }
-  .mini {
-    background: var(--card); border: 1px solid var(--line); border-radius: 13px;
-    padding: 11px 12px; margin-bottom: 9px; box-shadow: var(--shadow-soft);
-  }
-  .mini h5 { margin: 0 0 2px; font-size: .84rem; font-weight: 600; line-height: 1.3; }
-  .mini p { margin: 0 0 8px; font-size: .75rem; color: var(--muted); }
-  .mini .row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-  .mini select {
-    font: inherit; font-size: .72rem; border: 1px solid var(--line); border-radius: 8px;
-    padding: 4px 6px; background: var(--pink-whisper); color: var(--ink); cursor: pointer;
-  }
-  .mini a { font-size: .72rem; color: var(--pink-strong); text-decoration: none; }
-
-  /* ---------- profile ---------- */
-  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-soft); }
-  .panel h2 { font-family: var(--serif); font-weight: 600; margin: 0 0 4px; font-size: 1.5rem; }
-  .panel .sub { color: var(--muted); margin: 0 0 18px; font-size: .9rem; }
-  .pitch { font-size: .95rem; margin: 0 0 22px; }
-  .looking { background: var(--pink-whisper); border: 1px dashed var(--pink); border-radius: 14px; padding: 14px 16px; margin-bottom: 22px; font-size: .9rem; }
-  .looking strong { color: var(--pink-strong); font-weight: 600; }
-  .skills { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-  .skill-group h3 { margin: 0 0 8px; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-  .tag { display: inline-block; background: var(--pink-whisper); border-radius: 999px; padding: 3px 10px; font-size: .78rem; margin: 0 4px 6px 0; }
-  .langs { margin-top: 20px; font-size: .85rem; color: var(--muted); }
-
-  /* ---------- passphrase gate ---------- */
-  body.locked { overflow: hidden; }
-  .gate {
-    position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px;
-    background: radial-gradient(1200px 600px at 20% 10%, #ffe3ee 0%, transparent 60%),
-                radial-gradient(900px 500px at 80% 90%, #f3e8ff 0%, transparent 60%), var(--bg);
-  }
-  .gate-card {
-    width: min(420px, 100%); background: var(--card); border: 1px solid var(--line);
-    border-radius: 26px; padding: 40px 32px 32px; text-align: center; box-shadow: var(--shadow);
-  }
-  .gate-card .gate-heart { font-size: 2.2rem; color: var(--pink-strong); line-height: 1; }
-  .gate-card h2 { font-family: var(--serif); font-weight: 600; font-size: 1.7rem; margin: 14px 0 6px; }
-  .gate-card p { color: var(--muted); margin: 0 0 22px; font-size: .92rem; }
-  .gate-card form { display: flex; gap: 8px; }
-  .gate-card input {
-    flex: 1; border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px;
-    font: inherit; background: var(--pink-whisper); color: var(--ink); outline: none;
-  }
-  .gate-card input:focus { border-color: var(--pink); box-shadow: 0 0 0 3px var(--pink-whisper); }
-  .gate-card .btn { padding: 11px 18px; }
-  .gate-error { color: var(--pink-strong); font-size: .82rem; margin: 12px 0 0; }
-
-  /* ---------- misc ---------- */
-  .empty {
-    text-align: center; color: var(--muted); padding: 50px 20px; font-size: .92rem;
-    border: 1px dashed var(--line); border-radius: var(--radius); background: rgba(255,255,255,.5);
-  }
-  .empty .big { font-family: var(--serif); font-size: 1.3rem; color: var(--ink); display: block; margin-bottom: 6px; }
-  footer { margin-top: 60px; text-align: center; font-size: .75rem; color: var(--muted); }
-  footer .heart { color: var(--pink-strong); }
-  [hidden] { display: none !important; }
-  ::selection { background: var(--pink-soft); }
-  :focus-visible { outline: 2px solid var(--pink-strong); outline-offset: 2px; border-radius: 6px; }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    html { scroll-behavior: auto; }
-  }
+:root{--ink:#17191c;--muted:#656b73;--line:#e9e1e4;--paper:#faf5f7;--pink:#f7b6cc;--pink-strong:#e88fb0;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,"Aptos",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.01em}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.shell{max-width:1240px;margin:0 auto;padding:30px 34px 70px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.topbar-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.03em;text-decoration:none;color:var(--ink)}
+.brand-mark{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:var(--pink);font-size:12px;font-weight:850;letter-spacing:-.02em}
+.pill{border-radius:999px;padding:7px 12px;background:#fbe7ee;color:#8a3554;font-size:12px;font-weight:650;white-space:nowrap}
+header{position:relative;overflow:hidden;isolation:isolate;padding:36px 40px;background:#17191c;color:#fff;border-radius:22px;margin-bottom:24px}
+header::after{content:"";position:absolute;z-index:-1;width:310px;height:310px;right:6%;top:-170px;border:1px solid rgba(255,255,255,.25);border-radius:50%;box-shadow:0 0 0 28px rgba(247,182,204,.10),0 0 0 66px rgba(255,255,255,.08),0 0 0 110px rgba(255,255,255,.04)}
+.eyebrow{color:var(--pink);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
+h1{font:750 clamp(32px,4.8vw,54px)/1.02 Inter,"Aptos",-apple-system,"Segoe UI",sans-serif;letter-spacing:-.06em;margin:0 0 12px;max-width:820px}
+.subtitle{color:#c4c8c9;font-size:15.5px;max-width:70ch;margin:0}
+.roles{margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+.roles span{background:#2a2d2f;color:#dfe3e4;border-radius:999px;padding:5px 11px;font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 0 22px;padding:16px 0;border-top:1px solid #e3d8dc;border-bottom:1px solid #e3d8dc}
+.stat{padding:3px 22px;border-right:1px solid #e3d8dc}
+.stat:first-child{padding-left:4px}.stat:last-child{border-right:0}
+.stat b{display:block;font-size:29px;font-weight:680;letter-spacing:-.055em}
+.stat span{display:block;margin-top:6px;font-size:11px;letter-spacing:.11em;color:#777d80;text-transform:uppercase;font-weight:700}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tab{border:1px solid #e0d3d8;background:#fff;border-radius:999px;padding:8px 13px;font-weight:650;color:#4e5457;min-height:42px;display:inline-flex;align-items:center;gap:7px;transition:border-color .15s,background .15s,color .15s}
+.tab:hover{border-color:#cdb8c0}
+.tab.active{background:#17191c;border-color:#17191c;color:#fff}
+.tab .n{font-size:11px;font-weight:750;background:#f4eef0;color:#666d70;border-radius:999px;padding:2px 7px}
+.tab.active .n{background:var(--pink);color:#17191c}
+.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 10px}
+.toolbar .control{flex:1 1 145px}
+.toolbar #search{flex:2 1 260px}
+.control{width:100%;min-height:46px;border:1px solid #e0d3d8;border-radius:10px;background:#fff;padding:10px 13px;color:var(--ink)}
+.control::placeholder{color:#858b8e}
+.control:focus-visible,.tab:focus-visible,.button:focus-visible,.chip-btn:focus-visible{outline:3px solid var(--pink-strong);outline-offset:2px}
+.result-line{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#7a8083;font-size:13px;margin:12px 2px}
+.result-line strong{color:#353a3d;font-weight:600}
+.list{display:grid;gap:12px}
+.job{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;box-shadow:0 1px 2px rgba(20,25,28,.025);transition:border-color .15s,box-shadow .15s,transform .15s}
+.job:hover{border-color:#dccccf;box-shadow:0 8px 24px rgba(20,25,28,.06);transform:translateY(-1px)}
+.job-title{font-size:20px;font-weight:680;letter-spacing:-.03em;line-height:1.28;margin:0 0 6px}
+.company{font-weight:650;color:#303438}.location{color:#7a8083}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.chip{border-radius:999px;background:#f0f1ef;padding:5px 10px;font-size:11px;font-weight:600;color:#4e5457;line-height:1.35}
+.chip.score{font-weight:800}
+.score.hi{background:var(--pink);color:#3d1626}.score.mid{background:#fbe3ec;color:#8a3554}.score.lo{background:#f0f1ef;color:#666d70}
+.chip.reason{background:#f8f1f4;color:#6b4b56}
+.chip.cat{background:#17191c;color:#fff;font-weight:700}
+.chip.sub{background:#eef0f1;color:#40474a}
+.chip.src{background:#f2f3ef;color:#565f51}
+.chip.match{background:#fbe3ec;color:#8a3554;font-weight:750}
+.job-actions{display:flex;flex-direction:column;gap:9px;justify-content:center;min-width:170px}
+.quiet-actions{display:flex;gap:16px;margin-top:10px}
+.chip-btn{border:0;background:none;color:#7a8083;font-size:12.5px;font-weight:600;padding:0;text-decoration:underline;text-underline-offset:3px}
+.chip-btn:hover{color:var(--ink)}
+.chip-btn.on{color:#8a3554}
+.button{border:1px solid #ded3d6;border-radius:999px;min-height:46px;padding:10px 17px;font-weight:650;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#fff;color:var(--ink);transition:background .15s,border-color .15s,transform .15s}
+.button:hover{border-color:#cdb8c0;background:#faf3f5;transform:translateY(-1px)}
+.button.primary{background:var(--pink);border-color:var(--pink);color:#17191c}
+.button.primary:hover{background:var(--pink-strong);border-color:var(--pink-strong)}
+.button.small{min-height:40px;padding:8px 14px;font-size:13px}
+.button.on{background:#fbe3ec;border-color:#f3c8d6;color:#8a3554}
+.empty{background:#fff;border:1px dashed #dccbd1;border-radius:16px;padding:46px;text-align:center;color:#6c7374}
+.empty b{display:block;font-size:22px;color:#17191c;margin-bottom:6px;letter-spacing:-.03em}
+.privacy{font-size:12px;color:#7a8083;margin-top:26px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.panel h2{margin:0 0 4px;font-size:24px;letter-spacing:-.04em}
+.panel .sub{color:var(--muted);margin:0 0 18px;font-size:13.5px}
+.panel .pitch{margin:0 0 16px;max-width:75ch}
+.looking{background:#fdf4f7;border:1px dashed #f0c3d2;border-radius:12px;padding:13px 15px;margin:0 0 18px;font-size:14px}
+.looking strong{font-weight:700}
+.skill-group{margin-bottom:14px}
+.skill-group h3{margin:0 0 7px;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:#777d80;font-weight:700}
+.tag{display:inline-block;background:#f4eef0;border-radius:999px;padding:4px 10px;font-size:12px;margin:0 4px 5px 0}
+.track-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.track-line .control{width:auto;min-height:36px;padding:5px 10px;font-size:13px}
+.gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:var(--paper)}
+.gate-card{width:min(400px,100%);background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px 30px 30px;text-align:center;box-shadow:0 24px 60px rgba(20,25,28,.14)}
+.gate-mark{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:var(--pink);font-size:15px;font-weight:850;letter-spacing:-.02em;margin:0 auto 14px}
+.gate-card h2{margin:0 0 6px;font-size:22px;letter-spacing:-.04em}
+.gate-card p{color:var(--muted);margin:0 0 20px;font-size:13.5px}
+.gate-card form{display:flex;gap:8px}
+.gate-card input{flex:1;border:1px solid #e0d3d8;border-radius:10px;padding:11px 13px;font:inherit;background:#fbf7f8;color:var(--ink);outline:none}
+.gate-card input:focus{border-color:var(--pink-strong);box-shadow:0 0 0 3px #fbe7ee}
+.gate-error{color:#b23a63;font-size:12.5px;margin:12px 0 0}
+body.locked{overflow:hidden}
+[hidden]{display:none!important}
+@media (max-width:720px){
+  .shell{padding:18px 16px 50px}
+  header{padding:26px 22px;border-radius:18px}
+  .stats{grid-template-columns:repeat(2,1fr);row-gap:14px}
+  .stat:nth-child(2){border-right:0}
+  .stat{padding:3px 12px}
+  .job{grid-template-columns:1fr;gap:14px}
+  .job-actions{flex-direction:row;flex-wrap:wrap;min-width:0}
+  .job-actions .button{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
 </style>
 </head>
 <body class="locked">
-<div class="blob b1"></div>
-<div class="blob b2"></div>
-<div class="blob b3"></div>
 <div class="gate" id="gate" hidden>
   <div class="gate-card">
-    <div class="gate-heart">♡</div>
-    <h2 id="gate-title">Ce coin est à toi.</h2>
-    <p id="gate-prompt">Un petit mot pour entrer ?</p>
+    <div class="gate-mark">LY</div>
+    <h2 id="gate-title">Accès privé</h2>
+    <p id="gate-prompt">Mot de passe pour ouvrir Lina's Internship.</p>
     <form id="gate-form">
-      <input type="password" id="gate-input" autocomplete="off" placeholder="mot de passe" aria-label="Mot de passe">
-      <button class="btn primary" type="submit">Entrer</button>
+      <input type="password" id="gate-input" autocomplete="off" placeholder="Mot de passe" aria-label="Mot de passe">
+      <button class="button primary" type="submit">Entrer</button>
     </form>
-    <p class="gate-error" id="gate-error" hidden>Ce n'est pas tout à fait ça…</p>
+    <p class="gate-error" id="gate-error" hidden>Mot de passe incorrect.</p>
   </div>
 </div>
-<div class="wrap">
-  <header>
-    <span class="eyebrow">le coin carrière de</span>
-    <h1>Lina <span class="heart">♡</span></h1>
-    <svg class="squiggle" width="180" height="12" viewBox="0 0 180 12" fill="none" aria-hidden="true">
-      <path d="M2 8c18-7 34 5 52-1s33 6 51 0 34 4 52-2 20 0 20 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-    </svg>
-    <p class="hero-sub">Des offres choisies pour toi, à Paris et en Île-de-France, rien que pour toi.</p>
-    <p class="updated">Mise à jour&nbsp;: <strong id="updated" data-ts="__GENERATED_AT__">aujourd'hui</strong></p>
+<main class="shell">
+  <nav class="topbar" aria-label="Lina's Internship">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">LY</span><span>Lina's Internship</span></a>
+    <div class="topbar-tools">
+      <span class="pill" id="updatedPill">Mise à jour…</span>
+      <span class="pill">Paris / Île-de-France</span>
+    </div>
+  </nav>
+  <header id="top">
+    <p class="eyebrow">Sa recherche</p>
+    <h1>Trouve le stage qui te ressemble.</h1>
+    <p class="subtitle" id="profileSummary"></p>
+    <div class="roles" id="profileRoles"></div>
   </header>
-
-  <nav class="tabs" id="tabs">
-    <button class="tab active" data-tab="discover">Découvrir <span class="count" id="c-discover"></span></button>
-    <button class="tab" data-tab="saved">Gardées <span class="count" id="c-saved"></span></button>
-    <button class="tab" data-tab="applications">Candidatures <span class="count" id="c-apps"></span></button>
-    <button class="tab" data-tab="profile">Mon profil</button>
+  <section class="stats" aria-label="Résumé">
+    <div class="stat"><b id="totalCount">0</b><span>Offres</span></div>
+    <div class="stat"><b id="laneCount">0</b><span>Familles</span></div>
+    <div class="stat"><b id="sourceCount">0</b><span>Sources</span></div>
+    <div class="stat"><b id="newestDate">—</b><span>Plus récente</span></div>
+  </section>
+  <nav class="tabs" id="tabs" aria-label="Sections">
+    <button class="tab active" data-tab="offers" type="button">Offres <span class="n" id="n-offers">0</span></button>
+    <button class="tab" data-tab="saved" type="button">Gardées <span class="n" id="n-saved">0</span></button>
+    <button class="tab" data-tab="tracker" type="button">Candidatures <span class="n" id="n-tracker">0</span></button>
+    <button class="tab" data-tab="profile" type="button">Profil</button>
   </nav>
 
-  <!-- Découvrir -->
-  <section data-panel="discover">
-    <p class="greeting" id="greeting"></p>
+  <section data-panel="offers">
     <div class="toolbar">
-      <div class="chips" id="lane-filters"></div>
-      <input type="search" id="search" placeholder="Rechercher un poste, une entreprise…" aria-label="Rechercher">
-      <select id="sort" aria-label="Trier">
+      <input class="control" id="search" type="search" placeholder="Rechercher un poste, une entreprise, un mot-clé…" aria-label="Rechercher">
+      <select class="control" id="laneFilter" aria-label="Filtrer par famille"></select>
+      <select class="control" id="sort" aria-label="Trier">
         <option value="score">Meilleure correspondance</option>
-        <option value="date">Plus récentes</option>
+        <option value="newest">Plus récentes</option>
+        <option value="company">Entreprise A–Z</option>
+        <option value="title">Titre A–Z</option>
       </select>
     </div>
-    <div class="grid" id="discover-grid"></div>
-    <div class="empty" id="discover-empty" hidden>
-      <span class="big">Rien à afficher pour l'instant</span>
-      La prochaine récolte d'offres arrive demain matin.
-    </div>
+    <div class="result-line" role="status"><span id="resultCount">Chargement…</span><span>Pertinence calculée depuis son profil</span></div>
+    <section class="list" id="offersList" aria-live="polite"></section>
+    <div class="empty" id="offersEmpty" hidden><b>Aucune offre pour l'instant</b>La prochaine récolte arrive demain matin.</div>
   </section>
 
-  <!-- Gardées -->
   <section data-panel="saved" hidden>
-    <div class="grid" id="saved-grid"></div>
-    <div class="empty" id="saved-empty" hidden>
-      <span class="big">Aucune offre gardée</span>
-      Touche le petit cœur ♡ d'une offre pour la retrouver ici.
-    </div>
+    <section class="list" id="savedList" aria-live="polite"></section>
+    <div class="empty" id="savedEmpty" hidden><b>Aucune offre gardée</b>Gardez une offre pour la retrouver ici.</div>
   </section>
 
-  <!-- Candidatures -->
-  <section data-panel="applications" hidden>
-    <div class="board" id="board"></div>
-    <div class="empty" id="apps-empty" hidden>
-      <span class="big">Pas encore de candidature</span>
-      Garde une offre puis marque-la « à postuler » pour la suivre ici, du début à la réponse.
-    </div>
+  <section data-panel="tracker" hidden>
+    <section class="list" id="trackerList" aria-live="polite"></section>
+    <div class="empty" id="trackerEmpty" hidden><b>Aucune candidature</b>Gardez une offre puis suivez-la ici, de « à postuler » à la réponse.</div>
   </section>
 
-  <!-- Profil -->
   <section data-panel="profile" hidden>
-    <div class="panel" id="profile-panel"></div>
+    <div class="panel" id="profilePanel"></div>
   </section>
 
-  <footer>Fait avec <span class="heart">♥</span> pour Lina · Offres issues de sources publiques · Vérifie toujours l'annonce originale.</footer>
-</div>
+  <p class="privacy">Les offres proviennent de job boards publics. La pertinence est calculée à partir de son profil : c'est un guide, pas une garantie. Vérifiez toujours l'annonce originale. Les offres gardées et le suivi des candidatures restent dans ce navigateur.</p>
+</main>
 
 <script id="jobs-data" type="application/json">__JOBS_JSON__</script>
 <script id="profile-data" type="application/json">__PROFILE_JSON__</script>
@@ -313,43 +192,23 @@
   const JOBS = JSON.parse(document.getElementById('jobs-data').textContent || '[]');
   const PROFILE = JSON.parse(document.getElementById('profile-data').textContent || '{}');
   const LANES = Object.keys((PROFILE.search || {}).lanes || {});
-  const LS = {
-    saved: 'lina.saved', hidden: 'lina.hidden', status: 'lina.status',
-  };
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const load = (k, f) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch { return f; } };
+
   const state = {
-    saved: new Set(load(LS.saved, [])),
-    hidden: new Set(load(LS.hidden, [])),
-    status: load(LS.status, {}),
-    lane: 'Toutes',
+    saved: new Set(load('lina.saved', [])),
+    hidden: new Set(load('lina.hidden', [])),
+    status: load('lina.status', {}),
+    lane: '',
     query: '',
     sort: 'score',
   };
-  function load(key, fallback) {
-    try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch { return fallback; }
-  }
   function persist() {
-    localStorage.setItem(LS.saved, JSON.stringify([...state.saved]));
-    localStorage.setItem(LS.hidden, JSON.stringify([...state.hidden]));
-    localStorage.setItem(LS.status, JSON.stringify(state.status));
+    localStorage.setItem('lina.saved', JSON.stringify([...state.saved]));
+    localStorage.setItem('lina.hidden', JSON.stringify([...state.hidden]));
+    localStorage.setItem('lina.status', JSON.stringify(state.status));
   }
-  const byId = new Map(JOBS.map(j => [j.id, j]));
-  const $ = (sel, root = document) => root.querySelector(sel);
-  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const fmtDate = iso => {
-    if (!iso) return '';
-    const d = new Date(iso + 'T00:00:00');
-    if (isNaN(d)) return '';
-    return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
-  };
-  const ago = iso => {
-    if (!iso) return '';
-    const d = new Date(iso + 'T00:00:00');
-    if (isNaN(d)) return '';
-    const days = Math.max(0, Math.round((Date.now() - d.getTime()) / 86400000));
-    return days === 0 ? "aujourd'hui" : days === 1 ? 'hier' : `il y a ${days} j`;
-  };
-  const ringColor = p => p >= 75 ? 'var(--pink-strong)' : p >= 55 ? 'var(--pink)' : '#d9b9c6';
-  const isNew = j => j.days_old !== null && j.days_old !== undefined && j.days_old <= 3;
 
   const STATUSES = [
     { id: 'todo', label: 'À postuler' },
@@ -358,97 +217,125 @@
     { id: 'offer', label: 'Offre' },
     { id: 'rejected', label: 'Refusée' },
   ];
+  const statusLabel = id => (STATUSES.find(s => s.id === id) || {}).label || '';
+  const ago = iso => {
+    if (!iso) return '';
+    const d = new Date(iso + 'T00:00:00');
+    if (isNaN(d)) return '';
+    const days = Math.max(0, Math.round((Date.now() - d.getTime()) / 86400000));
+    return days === 0 ? "aujourd'hui" : days === 1 ? 'hier' : `il y a ${days} j`;
+  };
+  const fmtDate = iso => {
+    const d = new Date(iso);
+    return isNaN(d) ? '' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+  };
 
-  function card(j, featured = false) {
+  function card(j) {
     const saved = state.saved.has(j.id);
+    const st = state.status[j.id];
+    const scoreClass = j.score >= 75 ? 'hi' : j.score >= 55 ? 'mid' : 'lo';
+    const shownSkills = (j.matched_skills || []).slice(0, 3);
+    const shownReasons = (j.reasons || []).filter(r => r !== j.lane && !shownSkills.includes(r)).slice(0, 3);
     return `
-    <article class="job${featured ? ' featured' : ''}" data-id="${esc(j.id)}">
-      <div class="job-head">
-        <div class="ring" style="--p:${j.score || 0};--c:${ringColor(j.score || 0)}"><span>${j.score || 0}</span></div>
-        <div class="job-title">
-          ${featured ? '<p class="featured-label">le coup de cœur du jour</p>' : ''}
-          <h3>${esc(j.title)}</h3>
-          <p class="job-company">${esc(j.company)}</p>
+    <article class="job" data-id="${esc(j.id)}">
+      <div>
+        <h3 class="job-title">${esc(j.title)}</h3>
+        <div><span class="company">${esc(j.company)}</span> <span class="location">${j.location ? '· ' + esc(j.location) : ''}${j.date_posted ? ' · ' + ago(j.date_posted) : ''}</span></div>
+        <div class="chips">
+          <span class="chip score ${scoreClass}">${j.score || 0}%</span>
+          <span class="chip cat">${esc(j.lane)}</span>
+          ${j.contract ? `<span class="chip sub">${esc(j.contract)}</span>` : ''}
+          <span class="chip src">${esc(j.source || 'Job board')}</span>
+          ${shownSkills.map(s => `<span class="chip match">${esc(s)}</span>`).join('')}
+          ${shownReasons.map(r => `<span class="chip reason">${esc(r)}</span>`).join('')}
         </div>
-        <button class="icon-btn ${saved ? 'on' : ''}" data-act="save" title="${saved ? 'Retirer' : 'Garder'}">${saved ? '♥' : '♡'}</button>
+        <div class="quiet-actions">
+          <button class="chip-btn ${st ? 'on' : ''}" data-act="applied" type="button">${st ? '✓ ' + statusLabel(st) : 'Marquer postulé'}</button>
+          <button class="chip-btn" data-act="hide" type="button">Masquer</button>
+        </div>
       </div>
-      <div class="meta">
-        <span class="pill lane" style="--lane:${esc(j.lane_color || '#f7a8c4')}">${esc(j.lane)}</span>
-        ${j.contract ? `<span class="pill">${esc(j.contract)}</span>` : ''}
-        ${isNew(j) ? '<span class="pill new">Nouveau</span>' : ''}
-        <span class="pill">${esc(j.location || 'Paris')}${j.date_posted ? ' · ' + ago(j.date_posted) : ''}</span>
-      </div>
-      <div class="reasons">${(j.reasons || []).slice(0, 5).map(r => `<span class="reason">${esc(r)}</span>`).join('')}</div>
       <div class="job-actions">
-        <a class="btn primary" href="${esc(j.url)}" target="_blank" rel="noopener">Voir l'offre ↗</a>
-        <button class="btn ghost ${state.status[j.id] ? 'on' : ''}" data-act="applied">${state.status[j.id] ? '✓ ' + statusLabel(state.status[j.id]) : "J'ai postulé"}</button>
-        <button class="btn ghost" data-act="hide">Masquer</button>
+        <a class="button primary small" href="${esc(j.url)}" target="_blank" rel="noopener">Voir l'offre</a>
+        <button class="button small ${saved ? 'on' : ''}" data-act="save" type="button">${saved ? 'Gardée ✓' : 'Garder'}</button>
       </div>
     </article>`;
   }
-  function statusLabel(id) { return (STATUSES.find(s => s.id === id) || {}).label || ''; }
 
-  function visibleJobs() {
-    return JOBS.filter(j => !state.hidden.has(j.id));
-  }
+  const visibleJobs = () => JOBS.filter(j => !state.hidden.has(j.id));
+
   function filtered() {
     let list = visibleJobs().filter(j =>
-      (state.lane === 'Toutes' || j.lane === state.lane) &&
+      (!state.lane || j.lane === state.lane) &&
       (!state.query || (j.title + ' ' + j.company + ' ' + (j.description || '')).toLowerCase().includes(state.query))
     );
-    if (state.sort === 'date') list.sort((a, b) => (b.date_posted || '').localeCompare(a.date_posted || '') || b.score - a.score);
+    if (state.sort === 'newest') list.sort((a, b) => (b.date_posted || '').localeCompare(a.date_posted || '') || b.score - a.score);
+    else if (state.sort === 'company') list.sort((a, b) => (a.company || '').localeCompare(b.company || ''));
+    else if (state.sort === 'title') list.sort((a, b) => (a.title || '').localeCompare(b.title || ''));
     else list.sort((a, b) => b.score - a.score || (b.date_posted || '').localeCompare(a.date_posted || ''));
     return list;
   }
 
-  function renderDiscover() {
+  function renderOffers() {
     const list = filtered();
-    const [first, ...rest] = list;
-    $('#discover-grid').innerHTML = (first ? card(first, true) : '') + rest.map(j => card(j)).join('');
-    $('#discover-empty').hidden = list.length > 0;
+    $('#offersList').innerHTML = list.map(card).join('');
+    $('#offersEmpty').hidden = list.length > 0;
+    $('#offersList').hidden = list.length === 0;
+    $('#resultCount').innerHTML = `<strong>${list.length}</strong> offre${list.length > 1 ? 's' : ''} affichée${list.length > 1 ? 's' : ''}`;
   }
   function renderSaved() {
-    const list = visibleJobs().filter(j => state.saved.has(j.id));
-    list.sort((a, b) => Number(Boolean(state.status[b.id])) - Number(Boolean(state.status[a.id])) || b.score - a.score);
-    $('#saved-grid').innerHTML = list.map(card).join('');
-    $('#saved-empty').hidden = list.length > 0;
+    const list = visibleJobs().filter(j => state.saved.has(j.id)).sort((a, b) => b.score - a.score);
+    $('#savedList').innerHTML = list.map(card).join('');
+    $('#savedEmpty').hidden = list.length > 0;
+    $('#savedList').hidden = list.length === 0;
   }
-  function renderBoard() {
-    const tracked = visibleJobs().filter(j => state.saved.has(j.id) || state.status[j.id]);
-    const board = $('#board');
-    board.innerHTML = STATUSES.map(s => {
-      const items = tracked.filter(j => (state.status[j.id] || 'todo') === s.id);
-      return `<div class="col"><h4>${s.label}<span class="n">${items.length}</span></h4>${items.map(j => `
-        <div class="mini" data-id="${esc(j.id)}">
-          <h5>${esc(j.title)}</h5>
-          <p>${esc(j.company)}${j.location ? ' · ' + esc(j.location) : ''}</p>
-          <div class="row">
-            <select data-act="status">${STATUSES.map(o => `<option value="${o.id}" ${(state.status[j.id] || 'todo') === o.id ? 'selected' : ''}>${o.label}</option>`).join('')}</select>
-            <a href="${esc(j.url)}" target="_blank" rel="noopener">voir ↗</a>
+  function renderTracker() {
+    const list = visibleJobs().filter(j => state.saved.has(j.id) || state.status[j.id]).sort((a, b) => b.score - a.score);
+    $('#trackerList').innerHTML = list.map(j => `
+      <article class="job" data-id="${esc(j.id)}">
+        <div>
+          <h3 class="job-title">${esc(j.title)}</h3>
+          <div><span class="company">${esc(j.company)}</span> <span class="location">${j.location ? '· ' + esc(j.location) : ''}</span></div>
+          <div class="track-line">
+            <select class="control" data-act="status" aria-label="Statut de la candidature">
+              ${STATUSES.map(s => `<option value="${s.id}" ${(state.status[j.id] || 'todo') === s.id ? 'selected' : ''}>${s.label}</option>`).join('')}
+            </select>
+            <a class="button small" href="${esc(j.url)}" target="_blank" rel="noopener">Voir l'offre</a>
           </div>
-        </div>`).join('') || '<div class="empty" style="padding:14px 8px;font-size:.75rem">Vide</div>'}</div>`;
-    }).join('');
-    $('#apps-empty').hidden = tracked.length > 0;
-    board.hidden = tracked.length === 0;
+        </div>
+        <div class="job-actions">
+          <span class="chip score ${j.score >= 75 ? 'hi' : j.score >= 55 ? 'mid' : 'lo'}">${j.score || 0}%</span>
+          <span class="chip cat">${esc(j.lane)}</span>
+        </div>
+      </article>`).join('');
+    $('#trackerEmpty').hidden = list.length > 0;
+    $('#trackerList').hidden = list.length === 0;
+  }
+  function renderStats() {
+    const vis = visibleJobs();
+    $('#totalCount').textContent = vis.length;
+    $('#laneCount').textContent = new Set(vis.map(j => j.lane)).size;
+    $('#sourceCount').textContent = new Set(vis.map(j => j.source).filter(Boolean)).size;
+    const newest = vis.map(j => j.date_posted).filter(Boolean).sort().pop();
+    $('#newestDate').textContent = newest ? fmtDate(newest + 'T00:00:00') : '—';
+  }
+  function renderCounts() {
+    $('#n-offers').textContent = visibleJobs().length;
+    $('#n-saved').textContent = [...state.saved].filter(id => JOBS.some(j => j.id === id) && !state.hidden.has(id)).length;
+    $('#n-tracker').textContent = visibleJobs().filter(j => state.status[j.id]).length;
   }
   function renderProfile() {
     const groups = Object.entries(PROFILE.skills || {}).map(([name, items]) =>
       `<div class="skill-group"><h3>${esc(name)}</h3>${items.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>`).join('');
-    $('#profile-panel').innerHTML = `
+    $('#profilePanel').innerHTML = `
       <h2>${esc(PROFILE.display_name || 'Lina')}</h2>
       <p class="sub">${esc(PROFILE.headline || '')} · ${esc(PROFILE.location || 'Paris')}</p>
       <p class="pitch">${esc(PROFILE.pitch || '')}</p>
-      <div class="looking"><strong>Ce que je cherche&nbsp;:</strong> ${esc(PROFILE.looking_for || '')}</div>
-      <div class="skills">${groups}</div>
-      <p class="langs">Langues&nbsp;: ${esc((PROFILE.languages || []).join(' · '))}</p>
-      ${state.hidden.size ? `<p class="langs">${state.hidden.size} offre${state.hidden.size > 1 ? 's' : ''} masquée${state.hidden.size > 1 ? 's' : ''} <button class="btn ghost small" data-act="unhide-all">Tout réafficher</button></p>` : ''}`;
+      <div class="looking"><strong>Ce qu'elle cherche :</strong> ${esc(PROFILE.looking_for || '')}</div>
+      ${groups}
+      <div class="skill-group"><h3>Langues</h3>${(PROFILE.languages || []).map(l => `<span class="tag">${esc(l)}</span>`).join('')}</div>
+      ${state.hidden.size ? `<p class="sub">${state.hidden.size} offre${state.hidden.size > 1 ? 's' : ''} masquée${state.hidden.size > 1 ? 's' : ''} <button class="button small" data-act="unhide-all" type="button">Tout réafficher</button></p>` : ''}`;
   }
-  function renderCounts() {
-    $('#c-discover').textContent = visibleJobs().length || '';
-    $('#c-saved').textContent = [...state.saved].filter(id => byId.has(id) && !state.hidden.has(id)).length || '';
-    $('#c-apps').textContent = visibleJobs().filter(j => state.status[j.id]).length || '';
-  }
-  function renderAll() { renderDiscover(); renderSaved(); renderBoard(); renderCounts(); renderProfile(); }
+  function renderAll() { renderStats(); renderCounts(); renderOffers(); renderSaved(); renderTracker(); renderProfile(); }
 
   function setStatus(id, status) {
     if (!status || status === 'todo') delete state.status[id];
@@ -464,18 +351,9 @@
       document.querySelectorAll('[data-panel]').forEach(p => p.hidden = p.dataset.panel !== tab.dataset.tab);
       return;
     }
-    const chip = e.target.closest('.chip');
-    if (chip) {
-      state.lane = chip.dataset.lane;
-      document.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c === chip));
-      renderDiscover();
-      return;
-    }
     const btn = e.target.closest('[data-act]');
     if (!btn) return;
-    if (btn.dataset.act === 'unhide-all') {
-      state.hidden.clear(); persist(); renderProfile(); renderAll(); return;
-    }
+    if (btn.dataset.act === 'unhide-all') { state.hidden.clear(); persist(); renderAll(); return; }
     const holder = btn.closest('[data-id]');
     const id = holder && holder.dataset.id;
     if (!id) return;
@@ -487,18 +365,17 @@
     } else if (act === 'applied') {
       setStatus(id, state.status[id] ? undefined : 'applied');
     } else if (act === 'hide') {
-      state.hidden.add(id);
-      persist(); renderAll();
+      state.hidden.add(id); persist(); renderAll();
     }
   });
   document.addEventListener('change', e => {
     const sel = e.target.closest('select[data-act="status"]');
     if (!sel) return;
-    const id = sel.closest('[data-id]').dataset.id;
-    setStatus(id, sel.value);
+    setStatus(sel.closest('[data-id]').dataset.id, sel.value);
   });
-  $('#search').addEventListener('input', e => { state.query = e.target.value.trim().toLowerCase(); renderDiscover(); });
-  $('#sort').addEventListener('change', e => { state.sort = e.target.value; renderDiscover(); });
+  $('#search').addEventListener('input', e => { state.query = e.target.value.trim().toLowerCase(); renderOffers(); });
+  $('#sort').addEventListener('change', e => { state.sort = e.target.value; renderOffers(); });
+  $('#laneFilter').addEventListener('change', e => { state.lane = e.target.value; renderOffers(); });
 
   // Passphrase gate: a soft privacy screen, not real authentication.
   const GATE = PROFILE.gate || {};
@@ -508,11 +385,7 @@
     const locked = Boolean(GATE.passphrase) && localStorage.getItem(UNLOCK_KEY) !== '1';
     gateEl.hidden = !locked;
     document.body.classList.toggle('locked', locked);
-    if (locked) {
-      $('#gate-title').textContent = GATE.title || 'Ce coin est à toi.';
-      $('#gate-prompt').textContent = GATE.prompt || 'Un petit mot pour entrer ?';
-      setTimeout(() => $('#gate-input').focus(), 60);
-    }
+    if (locked) setTimeout(() => $('#gate-input').focus(), 60);
   }
   $('#gate-form').addEventListener('submit', e => {
     e.preventDefault();
@@ -528,15 +401,11 @@
   });
   applyLock();
 
-  // init
-  const hour = new Date().getHours();
-  $('#greeting').innerHTML = `${hour < 12 ? 'Bonjour' : hour < 18 ? 'Coucou' : 'Bonsoir'} <span>Lina</span>, voici ce qui t'attend.`;
-  const ts = $('#updated').dataset.ts;
-  const d = ts ? new Date(ts) : new Date();
-  $('#updated').textContent = isNaN(d) ? "aujourd'hui" : d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
-  $('#lane-filters').innerHTML = ['Toutes', ...LANES].map(l =>
-    `<button class="chip ${l === 'Toutes' ? 'active' : ''}" data-lane="${esc(l)}">${esc(l)}</button>`).join('');
-  renderProfile();
+  // init from profile
+  $('#profileSummary').textContent = PROFILE.pitch || '';
+  $('#profileRoles').innerHTML = LANES.map(l => `<span>${esc(l)}</span>`).join('');
+  $('#laneFilter').innerHTML = ['<option value="">Toutes les familles</option>', ...LANES.map(l => `<option value="${esc(l)}">${esc(l)}</option>`)].join('');
+  $('#updatedPill').textContent = 'Mise à jour ' + ((() => { const d = new Date('__GENERATED_AT__'); return isNaN(d) ? "aujourd'hui" : d.toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); })());
   renderAll();
 })();
 </script>

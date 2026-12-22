@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .build_site import build
 from .dedupe import dedupe, merge_with_cache
-from .normalize import clean_location
+from .normalize import clean_contract, clean_location
 from .scoring import rank_jobs
 from .sources import SOURCES
 
@@ -45,6 +45,7 @@ def main(from_cache: bool = False) -> int:
 
     for job in collected:
         job["location"] = clean_location(job.get("location"))
+        job["contract"] = clean_contract(job.get("contract"))
 
     fresh = dedupe(collected)
     merged = merge_with_cache(fresh, load_cache())

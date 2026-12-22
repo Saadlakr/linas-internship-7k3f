@@ -96,7 +96,7 @@
   "looking_for": "Stage de fin d'études · 6 mois · à partir d'avril 2027 · Paris / Île-de-France",
   "gate": {
     "passphrase": "lina",
-    "title": "Ce coin est à toi.",
-    "prompt": "Un petit mot pour entrer ?"
+    "title": "Accès privé",
+    "prompt": "Mot de passe pour ouvrir Lina's Internship."
   }
 }

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import sys
 
-from ..normalize import clean_location, job_id
+from ..normalize import clean_contract, clean_location, job_id
 
 
 def _clean(value) -> str:
@@ -11,6 +11,10 @@ def _clean(value) -> str:
         return ""
     text = str(value).strip()
     return "" if text.lower() in ("nan", "none", "nat") else text
+
+
+def _contract(value) -> str:
+    return clean_contract(_clean(value))
 
 
 def fetch(profile: dict, log=print) -> list[dict]:
@@ -60,7 +64,7 @@ def fetch(profile: dict, log=print) -> list[dict]:
                     "url": url,
                     "description": _clean(row.get("description"))[:1200],
                     "date_posted": _clean(row.get("date_posted"))[:10],
-                    "contract": _clean(row.get("job_type")),
+                    "contract": _contract(row.get("job_type")),
                     "source": _clean(row.get("site")).capitalize() or "Job board",
                     "lane_hint": lane,
                 })

@@ -39,6 +39,19 @@ def clean_location(value) -> str:
     return text.replace(", A8,", ", Île-de-France,").replace(", A8", ", Île-de-France")
 
 
+CONTRACT_LABELS = {"internship": "Stage", "fulltime": "CDI", "parttime": "Temps partiel",
+                   "contract": "Freelance", "temporary": "Intérim", "volunteer": "Bénévolat"}
+
+
+def clean_contract(value) -> str:
+    raw = str(value or "").strip()
+    if raw.lower() in ("nan", "none", "nat"):
+        return ""
+    parts = [p.strip() for p in raw.split(",") if p.strip()]
+    mapped = [CONTRACT_LABELS.get(p.lower(), p) for p in parts]
+    return " · ".join(dict.fromkeys(mapped))
+
+
 def job_id(url: str, title: str, company: str) -> str:
     seed = (url or "") + "|" + fold(title) + "|" + fold(company)
     return hashlib.sha1(seed.encode("utf-8")).hexdigest()[:12]
