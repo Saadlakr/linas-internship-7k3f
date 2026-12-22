@@ -1,4 +1,5 @@
-"""Fallback PDF build of Lina's CV with reportlab (same content as the DOCX).
+"""Lina's CV as PDF, styled after Saad's CV (Georgia name, Arial body,
+ruled section headings, generous spacing, ATS-safe single column).
 
 Usage: python cv/build_pdf.py [output.pdf]
 """
@@ -13,28 +14,71 @@ from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (HRFlowable, ListFlowable, ListItem, Paragraph,
-                               SimpleDocTemplate, Spacer)
+                               SimpleDocTemplate)
 
 ROOT = Path(__file__).resolve().parent
-INK = colors.HexColor("#222222")
+INK = colors.HexColor("#1a1a1a")
 MUTED = colors.HexColor("#555555")
+RULE = colors.HexColor("#8a8a8a")
 
-name_style = ParagraphStyle("name", fontName="Helvetica-Bold", fontSize=20, leading=23,
-                            alignment=TA_CENTER, textColor=INK, spaceAfter=2)
-tag_style = ParagraphStyle("tag", fontName="Helvetica", fontSize=8, leading=10,
-                           alignment=TA_CENTER, textColor=MUTED, spaceAfter=2)
-contact_style = ParagraphStyle("contact", fontName="Helvetica", fontSize=8, leading=10,
-                               alignment=TA_CENTER, textColor=INK, spaceAfter=2)
-avail_style = ParagraphStyle("avail", fontName="Helvetica-Oblique", fontSize=8, leading=10,
+FONT_DIR = Path(r"C:\Windows\Fonts")
+for name, file in {
+    "Arial": "arial.ttf", "Arial-Bold": "arialbd.ttf",
+    "Arial-Italic": "ariali.ttf", "Arial-BoldItalic": "arialbi.ttf",
+    "Georgia-Bold": "georgiab.ttf",
+}.items():
+    pdfmetrics.registerFont(TTFont(name, str(FONT_DIR / file)))
+pdfmetrics.registerFontFamily("Arial", normal="Arial", bold="Arial-Bold",
+                              italic="Arial-Italic", boldItalic="Arial-BoldItalic")
+
+name_style = ParagraphStyle("name", fontName="Georgia-Bold", fontSize=21, leading=24,
                             alignment=TA_CENTER, textColor=INK, spaceAfter=4)
-section_style = ParagraphStyle("section", fontName="Helvetica-Bold", fontSize=10, leading=12,
-                               textColor=INK, spaceBefore=7, spaceAfter=1)
-entry_style = ParagraphStyle("entry", fontName="Helvetica-Bold", fontSize=8.6, leading=10.4,
-                             textColor=INK, spaceBefore=3, spaceAfter=1)
-body_style = ParagraphStyle("body", fontName="Helvetica", fontSize=8.4, leading=10.2,
+tag_style = ParagraphStyle("tag", fontName="Arial", fontSize=8.6, leading=11,
+                           alignment=TA_CENTER, textColor=MUTED, spaceAfter=3)
+contact_style = ParagraphStyle("contact", fontName="Arial", fontSize=8.6, leading=11,
+                               alignment=TA_CENTER, textColor=INK, spaceAfter=3)
+avail_style = ParagraphStyle("avail", fontName="Arial-Italic", fontSize=8.6, leading=11,
+                            alignment=TA_CENTER, textColor=INK, spaceAfter=6)
+section_style = ParagraphStyle("section", fontName="Arial-Bold", fontSize=9.6, leading=11.5,
+                               textColor=INK, spaceBefore=4, spaceAfter=1)
+entry_style = ParagraphStyle("entry", fontName="Arial-Bold", fontSize=9.2, leading=12.4,
+                             textColor=INK, spaceBefore=2, spaceAfter=1.5)
+body_style = ParagraphStyle("body", fontName="Arial", fontSize=9.2, leading=12.0,
                             textColor=INK, spaceAfter=1.5)
+plain_style = ParagraphStyle("plain", parent=body_style, textColor=MUTED, spaceAfter=5)
 line_style = ParagraphStyle("line", parent=body_style, spaceAfter=1)
+
+
+def _split_heading(heading: str) -> tuple[str, str]:
+    if "|" in heading:
+        left, right = heading.split("|", 1)
+        return left.strip(), right.strip()
+    return heading.strip(), ""
+
+
+def _entry(entry: dict) -> Paragraph:
+    left, right = _split_heading(entry["heading"])
+    dates = f'  <font color="#555555" size="8.8">{entry["dates"]}</font>' if entry.get("dates") else ""
+    right_html = f" | <i>{right}</i>" if right else ""
+    return Paragraph(f"<b>{left}</b>{right_html}{dates}", entry_style)
+
+
+def _bullets(items: list[str]) -> ListFlowable:
+    return ListFlowable(
+        [ListItem(Paragraph(i, body_style), leftIndent=11) for i in items],
+        bulletType="bullet", start="•", bulletFontName="Arial", bulletFontSize=7.5,
+        leftIndent=11, bulletOffsetY=-0.5, spaceAfter=0,
+    )
+
+
+def _label_line(text: str) -> Paragraph:
+    if ":" in text:
+        label, rest = text.split(":", 1)
+        return Paragraph(f"<b>{label} :</b>{rest}", line_style)
+    return Paragraph(text, line_style)
 
 
 def build(out: Path) -> None:
@@ -43,44 +87,42 @@ def build(out: Path) -> None:
     local = ROOT / "contact.local.json"
     if local.exists():
         content["contact"] = json.loads(local.read_text(encoding="utf-8"))["contact"]
+
     doc = SimpleDocTemplate(str(out), pagesize=A4,
-                            leftMargin=16 * mm, rightMargin=16 * mm,
-                            topMargin=14 * mm, bottomMargin=12 * mm,
+                            leftMargin=18 * mm, rightMargin=18 * mm,
+                            topMargin=10 * mm, bottomMargin=9 * mm,
                             title="Lina Yeou - CV", author="Lina Yeou")
     story = [
         Paragraph(content["name"], name_style),
         Paragraph(content["tagline"], tag_style),
         Paragraph(content["contact"], contact_style),
         Paragraph(content["availability"], avail_style),
+        HRFlowable(width="100%", thickness=0.7, color=RULE, spaceBefore=2, spaceAfter=0),
     ]
 
     for section in content["sections"]:
         story.append(Paragraph(section["title"], section_style))
-        story.append(HRFlowable(width="100%", thickness=0.6, color=colors.HexColor("#999999"),
-                                spaceBefore=0, spaceAfter=2.5))
+        story.append(HRFlowable(width="100%", thickness=0.7, color=RULE,
+                                spaceBefore=0, spaceAfter=3))
         if section["type"] == "paragraph":
             story.append(Paragraph(section["text"], body_style))
         elif section["type"] == "bullets":
             story.append(_bullets(section["bullets"]))
         elif section["type"] == "lines":
             for line in section["lines"]:
-                story.append(Paragraph(line, line_style))
+                story.append(_label_line(line))
         elif section["type"] == "entries":
             for entry in section["entries"]:
-                dates = f' · <font color="#555555" size="7.8">{entry["dates"]}</font>' if entry.get("dates") else ""
-                story.append(Paragraph(entry["heading"] + dates, entry_style))
+                story.append(_entry(entry))
                 if entry.get("bullets"):
-                    story.append(_bullets(entry["bullets"]))
+                    if section["title"].startswith("FORMATION"):
+                        for b in entry["bullets"]:
+                            story.append(Paragraph(b, plain_style))
+                    else:
+                        story.append(_bullets(entry["bullets"]))
 
     doc.build(story)
     print("wrote", out)
-
-
-def _bullets(items: list[str]):
-    return ListFlowable(
-        [ListItem(Paragraph(i, body_style), leftIndent=10) for i in items],
-        bulletType="bullet", start="•", bulletFontSize=7, leftIndent=10, bulletOffsetY=-0.5,
-    )
 
 
 if __name__ == "__main__":
