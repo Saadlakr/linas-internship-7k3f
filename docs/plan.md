@@ -10,7 +10,8 @@ Date: 2026-12-22
 - [x] Live run: 345 jobs collected, 120 kept
 - [x] GitHub Actions workflow: daily cron + manual dispatch, deploy to Pages
 - [x] Master CV: ATS-ready FR version (DOCX + PDF) via `cv/build_docx.cjs` / `cv/build_pdf.py`
-- [ ] Create GitHub repo, push, enable Pages
+- [x] Create GitHub repo, push, enable Pages (https://saadlakr.github.io/petit-coin-a-toi-7k3f/)
+- [x] Unguessable link (repo renamed) + soft passphrase gate
 
 ## Follow-ups
 

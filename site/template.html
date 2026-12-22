@@ -188,6 +188,29 @@
   .tag { display: inline-block; background: var(--pink-whisper); border-radius: 999px; padding: 3px 10px; font-size: .78rem; margin: 0 4px 6px 0; }
   .langs { margin-top: 20px; font-size: .85rem; color: var(--muted); }
 
+  /* ---------- passphrase gate ---------- */
+  body.locked { overflow: hidden; }
+  .gate {
+    position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px;
+    background: radial-gradient(1200px 600px at 20% 10%, #ffe3ee 0%, transparent 60%),
+                radial-gradient(900px 500px at 80% 90%, #f3e8ff 0%, transparent 60%), var(--bg);
+  }
+  .gate-card {
+    width: min(420px, 100%); background: var(--card); border: 1px solid var(--line);
+    border-radius: 26px; padding: 40px 32px 32px; text-align: center; box-shadow: var(--shadow);
+  }
+  .gate-card .gate-heart { font-size: 2.2rem; color: var(--pink-strong); line-height: 1; }
+  .gate-card h2 { font-family: var(--serif); font-weight: 600; font-size: 1.7rem; margin: 14px 0 6px; }
+  .gate-card p { color: var(--muted); margin: 0 0 22px; font-size: .92rem; }
+  .gate-card form { display: flex; gap: 8px; }
+  .gate-card input {
+    flex: 1; border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px;
+    font: inherit; background: var(--pink-whisper); color: var(--ink); outline: none;
+  }
+  .gate-card input:focus { border-color: var(--pink); box-shadow: 0 0 0 3px var(--pink-whisper); }
+  .gate-card .btn { padding: 11px 18px; }
+  .gate-error { color: var(--pink-strong); font-size: .82rem; margin: 12px 0 0; }
+
   /* ---------- misc ---------- */
   .empty {
     text-align: center; color: var(--muted); padding: 50px 20px; font-size: .92rem;
@@ -205,10 +228,22 @@
   }
 </style>
 </head>
-<body>
+<body class="locked">
 <div class="blob b1"></div>
 <div class="blob b2"></div>
 <div class="blob b3"></div>
+<div class="gate" id="gate" hidden>
+  <div class="gate-card">
+    <div class="gate-heart">♡</div>
+    <h2 id="gate-title">Ce coin est à toi.</h2>
+    <p id="gate-prompt">Un petit mot pour entrer ?</p>
+    <form id="gate-form">
+      <input type="password" id="gate-input" autocomplete="off" placeholder="mot de passe" aria-label="Mot de passe">
+      <button class="btn primary" type="submit">Entrer</button>
+    </form>
+    <p class="gate-error" id="gate-error" hidden>Ce n'est pas tout à fait ça…</p>
+  </div>
+</div>
 <div class="wrap">
   <header>
     <span class="eyebrow">le coin carrière de</span>
@@ -464,6 +499,34 @@
   });
   $('#search').addEventListener('input', e => { state.query = e.target.value.trim().toLowerCase(); renderDiscover(); });
   $('#sort').addEventListener('change', e => { state.sort = e.target.value; renderDiscover(); });
+
+  // Passphrase gate: a soft privacy screen, not real authentication.
+  const GATE = PROFILE.gate || {};
+  const UNLOCK_KEY = 'lina.unlocked';
+  const gateEl = $('#gate');
+  function applyLock() {
+    const locked = Boolean(GATE.passphrase) && localStorage.getItem(UNLOCK_KEY) !== '1';
+    gateEl.hidden = !locked;
+    document.body.classList.toggle('locked', locked);
+    if (locked) {
+      $('#gate-title').textContent = GATE.title || 'Ce coin est à toi.';
+      $('#gate-prompt').textContent = GATE.prompt || 'Un petit mot pour entrer ?';
+      setTimeout(() => $('#gate-input').focus(), 60);
+    }
+  }
+  $('#gate-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const value = $('#gate-input').value.trim().toLowerCase();
+    if (value && value === String(GATE.passphrase).toLowerCase()) {
+      localStorage.setItem(UNLOCK_KEY, '1');
+      $('#gate-error').hidden = true;
+      applyLock();
+    } else {
+      $('#gate-error').hidden = false;
+      $('#gate-input').select();
+    }
+  });
+  applyLock();
 
   // init
   const hour = new Date().getHours();

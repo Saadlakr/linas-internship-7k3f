@@ -93,5 +93,10 @@
     "Incubateur Lumière (Lyon) – mission de conseil, projet de vélos"
   ],
   "languages": ["Français (C2)", "Arabe (C2)", "Anglais (C2, TOEIC 990)", "Espagnol (B1)"],
-  "looking_for": "Stage de fin d'études · 6 mois · à partir d'avril 2027 · Paris / Île-de-France"
+  "looking_for": "Stage de fin d'études · 6 mois · à partir d'avril 2027 · Paris / Île-de-France",
+  "gate": {
+    "passphrase": "lina",
+    "title": "Ce coin est à toi.",
+    "prompt": "Un petit mot pour entrer ?"
+  }
 }

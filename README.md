@@ -5,6 +5,9 @@ itself on a schedule, pulls fresh jobs around Paris (Île-de-France), scores
 them against her CV and shows the best matches with a plain-French "why this
 suits you" line.
 
+- Live: https://saadlakr.github.io/petit-coin-a-toi-7k3f/
+- Repo: https://github.com/Saadlakr/petit-coin-a-toi-7k3f
+
 ## How it works
 
 - `pipeline/run.py` collects jobs from JobSpy (Indeed / LinkedIn) and, when
@@ -40,4 +43,6 @@ Without them, the site still runs on JobSpy results and the cache.
 
 The published page contains only Lina's first name, her profile pitch and
 public job listings. Saved jobs and the application tracker live in her
-browser (localStorage). The CV itself is not published.
+browser (localStorage). The CV itself is not published: her phone and email
+live in `cv/contact.local.json`, which is gitignored, and the generated CV
+files stay local too.
