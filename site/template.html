@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fff6f8">
+<title>Le coin carrière de Lina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fff6f8;
+    --bg-soft: #ffeef4;
+    --card: #ffffff;
+    --ink: #4a2433;
+    --muted: #9c7484;
+    --line: #f7dbe6;
+    --pink: #f7a8c4;
+    --pink-strong: #e26593;
+    --pink-soft: #ffd9e6;
+    --pink-whisper: #fff0f5;
+    --lav: #c9b8f0;
+    --mint: #9fd4c4;
+    --peach: #f2c48d;
+    --shadow: 0 10px 30px rgba(226, 101, 147, .10);
+    --shadow-soft: 0 4px 14px rgba(226, 101, 147, .08);
+    --radius: 20px;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Karla", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .blob { position: fixed; border-radius: 50%; filter: blur(70px); opacity: .5; pointer-events: none; z-index: 0; }
+  .blob.b1 { width: 340px; height: 340px; background: #ffd3e2; top: -120px; right: -80px; }
+  .blob.b2 { width: 260px; height: 260px; background: #efe3ff; top: 30%; left: -140px; }
+  .blob.b3 { width: 300px; height: 300px; background: #ffe9d6; bottom: -100px; right: -60px; }
+  .wrap { position: relative; z-index: 1; max-width: 980px; margin: 0 auto; padding: 0 20px 80px; }
+
+  /* ---------- header ---------- */
+  header { padding: 56px 0 20px; }
+  .eyebrow { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--muted); }
+  h1 { font-family: var(--serif); font-size: clamp(2.6rem, 7vw, 4rem); font-weight: 600; margin: .1em 0 .05em; line-height: 1.05; }
+  h1 .heart { color: var(--pink-strong); font-size: .7em; vertical-align: .25em; }
+  .squiggle { display: block; margin: -4px 0 12px; color: var(--pink); }
+  .hero-sub { margin: 0; color: var(--muted); max-width: 46ch; }
+  .updated { margin: 14px 0 0; font-size: .8rem; color: var(--muted); }
+  .updated strong { color: var(--pink-strong); font-weight: 500; }
+
+  /* ---------- tabs ---------- */
+  nav.tabs {
+    position: sticky; top: 0; z-index: 20;
+    display: flex; gap: 6px; overflow-x: auto;
+    padding: 12px 0; margin: 8px 0 24px;
+    background: linear-gradient(var(--bg) 70%, rgba(255,246,248,0));
+    -webkit-overflow-scrolling: touch;
+  }
+  nav.tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    border: 1px solid transparent; background: transparent; color: var(--muted);
+    padding: 9px 16px; border-radius: 999px; font: inherit; font-size: .9rem; font-weight: 500;
+    cursor: pointer; white-space: nowrap; transition: all .18s ease; display: inline-flex; align-items: center; gap: 7px;
+  }
+  .tab:hover { color: var(--ink); }
+  .tab.active { background: var(--card); color: var(--ink); border-color: var(--line); box-shadow: var(--shadow-soft); }
+  .tab .count {
+    font-size: .72rem; background: var(--pink-soft); color: var(--pink-strong);
+    border-radius: 999px; padding: 1px 7px; font-weight: 600;
+  }
+  .tab .count:empty { display: none; }
+
+  /* ---------- toolbar ---------- */
+  .greeting { font-family: var(--serif); font-size: 1.35rem; margin: 4px 0 18px; }
+  .greeting span { color: var(--pink-strong); }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; align-items: center; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    padding: 6px 13px; border-radius: 999px; font: inherit; font-size: .8rem; cursor: pointer;
+    transition: all .15s ease;
+  }
+  .chip:hover { border-color: var(--pink); color: var(--ink); }
+  .chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .toolbar input[type="search"], .toolbar select {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    border-radius: 12px; padding: 9px 13px; font: inherit; font-size: .85rem; outline: none;
+  }
+  .toolbar input[type="search"] { flex: 1 1 200px; min-width: 150px; }
+  .toolbar input[type="search"]:focus, .toolbar select:focus { border-color: var(--pink); box-shadow: 0 0 0 3px var(--pink-whisper); }
+
+  /* ---------- job cards ---------- */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .job {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px; box-shadow: var(--shadow-soft); display: flex; flex-direction: column; gap: 12px;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .job:hover { box-shadow: var(--shadow); border-color: var(--pink); }
+  .job.featured {
+    grid-column: 1 / -1; padding: 26px;
+    background: linear-gradient(115deg, #fff 55%, var(--pink-whisper));
+    border-color: var(--pink-soft);
+  }
+  .job.featured .ring { flex-basis: 64px; width: 64px; height: 64px; }
+  .job.featured .ring span { font-size: 1rem; }
+  .job.featured .job-title h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
+  .featured-label { margin: 0 0 3px; font-family: var(--serif); font-style: italic; font-size: .85rem; color: var(--pink-strong); }
+  .job-head { display: flex; gap: 12px; align-items: flex-start; }
+  .ring {
+    --p: 0; --c: var(--pink-strong);
+    position: relative; flex: 0 0 52px; width: 52px; height: 52px; border-radius: 50%;
+    background: conic-gradient(var(--c) calc(var(--p) * 1%), var(--pink-whisper) 0);
+    display: grid; place-items: center;
+  }
+  .ring::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--card); }
+  .ring span { position: relative; font-size: .8rem; font-weight: 600; color: var(--ink); }
+  .job-title { flex: 1; min-width: 0; }
+  .job-title h3 { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+  .job-company { margin: 2px 0 0; font-size: .85rem; color: var(--muted); }
+  .icon-btn {
+    border: none; background: transparent; font-size: 1.25rem; cursor: pointer; color: var(--pink);
+    padding: 2px 6px; border-radius: 50%; transition: transform .15s ease, color .15s ease; line-height: 1;
+  }
+  .icon-btn:hover { transform: scale(1.15); }
+  .icon-btn.on { color: var(--pink-strong); }
+  .icon-btn.pop { animation: pop .3s ease; }
+  @keyframes pop { 50% { transform: scale(1.45); } }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    font-size: .72rem; padding: 3px 10px; border-radius: 999px;
+    background: var(--pink-whisper); color: var(--muted); border: 1px solid transparent; white-space: nowrap;
+  }
+  .pill.lane { color: var(--ink); background: color-mix(in srgb, var(--lane) 22%, white); }
+  .pill.new { background: var(--pink-soft); color: var(--pink-strong); font-weight: 600; }
+  .reasons { display: flex; flex-wrap: wrap; gap: 5px; }
+  .reason { font-size: .72rem; color: var(--pink-strong); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; }
+  .reason::before { content: "✿ "; font-size: .7em; }
+  .job-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+  .btn {
+    font: inherit; font-size: .82rem; font-weight: 500; border-radius: 11px; padding: 8px 14px;
+    cursor: pointer; border: 1px solid transparent; text-decoration: none; transition: all .15s ease;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn.primary { background: var(--ink); color: #fff; }
+  .btn.primary:hover { background: var(--pink-strong); }
+  .btn.ghost { background: transparent; color: var(--muted); border-color: var(--line); }
+  .btn.ghost:hover { border-color: var(--pink); color: var(--ink); }
+  .btn.ghost.on { background: var(--pink-soft); color: var(--pink-strong); border-color: var(--pink-soft); }
+  .btn.small { padding: 6px 10px; font-size: .76rem; }
+
+  /* ---------- applications ---------- */
+  .board { display: grid; grid-template-columns: repeat(5, minmax(200px, 1fr)); gap: 12px; overflow-x: auto; padding-bottom: 10px; }
+  @media (max-width: 860px) { .board { grid-template-columns: repeat(5, 230px); } }
+  .col { background: var(--bg-soft); border-radius: 16px; padding: 12px; min-height: 120px; }
+  .col h4 { margin: 2px 4px 10px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; }
+  .col h4 .n { color: var(--pink-strong); }
+  .mini {
+    background: var(--card); border: 1px solid var(--line); border-radius: 13px;
+    padding: 11px 12px; margin-bottom: 9px; box-shadow: var(--shadow-soft);
+  }
+  .mini h5 { margin: 0 0 2px; font-size: .84rem; font-weight: 600; line-height: 1.3; }
+  .mini p { margin: 0 0 8px; font-size: .75rem; color: var(--muted); }
+  .mini .row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .mini select {
+    font: inherit; font-size: .72rem; border: 1px solid var(--line); border-radius: 8px;
+    padding: 4px 6px; background: var(--pink-whisper); color: var(--ink); cursor: pointer;
+  }
+  .mini a { font-size: .72rem; color: var(--pink-strong); text-decoration: none; }
+
+  /* ---------- profile ---------- */
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-soft); }
+  .panel h2 { font-family: var(--serif); font-weight: 600; margin: 0 0 4px; font-size: 1.5rem; }
+  .panel .sub { color: var(--muted); margin: 0 0 18px; font-size: .9rem; }
+  .pitch { font-size: .95rem; margin: 0 0 22px; }
+  .looking { background: var(--pink-whisper); border: 1px dashed var(--pink); border-radius: 14px; padding: 14px 16px; margin-bottom: 22px; font-size: .9rem; }
+  .looking strong { color: var(--pink-strong); font-weight: 600; }
+  .skills { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .skill-group h3 { margin: 0 0 8px; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .tag { display: inline-block; background: var(--pink-whisper); border-radius: 999px; padding: 3px 10px; font-size: .78rem; margin: 0 4px 6px 0; }
+  .langs { margin-top: 20px; font-size: .85rem; color: var(--muted); }
+
+  /* ---------- misc ---------- */
+  .empty {
+    text-align: center; color: var(--muted); padding: 50px 20px; font-size: .92rem;
+    border: 1px dashed var(--line); border-radius: var(--radius); background: rgba(255,255,255,.5);
+  }
+  .empty .big { font-family: var(--serif); font-size: 1.3rem; color: var(--ink); display: block; margin-bottom: 6px; }
+  footer { margin-top: 60px; text-align: center; font-size: .75rem; color: var(--muted); }
+  footer .heart { color: var(--pink-strong); }
+  [hidden] { display: none !important; }
+  ::selection { background: var(--pink-soft); }
+  :focus-visible { outline: 2px solid var(--pink-strong); outline-offset: 2px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">le coin carrière de</span>
+    <h1>Lina <span class="heart">♡</span></h1>
+    <svg class="squiggle" width="180" height="12" viewBox="0 0 180 12" fill="none" aria-hidden="true">
+      <path d="M2 8c18-7 34 5 52-1s33 6 51 0 34 4 52-2 20 0 20 0" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <p class="hero-sub">Des offres choisies pour toi, à Paris et en Île-de-France, rien que pour toi.</p>
+    <p class="updated">Mise à jour&nbsp;: <strong id="updated" data-ts="__GENERATED_AT__">aujourd'hui</strong></p>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="discover">Découvrir <span class="count" id="c-discover"></span></button>
+    <button class="tab" data-tab="saved">Gardées <span class="count" id="c-saved"></span></button>
+    <button class="tab" data-tab="applications">Candidatures <span class="count" id="c-apps"></span></button>
+    <button class="tab" data-tab="profile">Mon profil</button>
+  </nav>
+
+  <!-- Découvrir -->
+  <section data-panel="discover">
+    <p class="greeting" id="greeting"></p>
+    <div class="toolbar">
+      <div class="chips" id="lane-filters"></div>
+      <input type="search" id="search" placeholder="Rechercher un poste, une entreprise…" aria-label="Rechercher">
+      <select id="sort" aria-label="Trier">
+        <option value="score">Meilleure correspondance</option>
+        <option value="date">Plus récentes</option>
+      </select>
+    </div>
+    <div class="grid" id="discover-grid"></div>
+    <div class="empty" id="discover-empty" hidden>
+      <span class="big">Rien à afficher pour l'instant</span>
+      La prochaine récolte d'offres arrive demain matin.
+    </div>
+  </section>
+
+  <!-- Gardées -->
+  <section data-panel="saved" hidden>
+    <div class="grid" id="saved-grid"></div>
+    <div class="empty" id="saved-empty" hidden>
+      <span class="big">Aucune offre gardée</span>
+      Touche le petit cœur ♡ d'une offre pour la retrouver ici.
+    </div>
+  </section>
+
+  <!-- Candidatures -->
+  <section data-panel="applications" hidden>
+    <div class="board" id="board"></div>
+    <div class="empty" id="apps-empty" hidden>
+      <span class="big">Pas encore de candidature</span>
+      Garde une offre puis marque-la « à postuler » pour la suivre ici, du début à la réponse.
+    </div>
+  </section>
+
+  <!-- Profil -->
+  <section data-panel="profile" hidden>
+    <div class="panel" id="profile-panel"></div>
+  </section>
+
+  <footer>Fait avec <span class="heart">♥</span> pour Lina · Offres issues de sources publiques · Vérifie toujours l'annonce originale.</footer>
+</div>
+
+<script id="jobs-data" type="application/json">__JOBS_JSON__</script>
+<script id="profile-data" type="application/json">__PROFILE_JSON__</script>
+<script>
+(() => {
+  const JOBS = JSON.parse(document.getElementById('jobs-data').textContent || '[]');
+  const PROFILE = JSON.parse(document.getElementById('profile-data').textContent || '{}');
+  const LANES = Object.keys((PROFILE.search || {}).lanes || {});
+  const LS = {
+    saved: 'lina.saved', hidden: 'lina.hidden', status: 'lina.status',
+  };
+  const state = {
+    saved: new Set(load(LS.saved, [])),
+    hidden: new Set(load(LS.hidden, [])),
+    status: load(LS.status, {}),
+    lane: 'Toutes',
+    query: '',
+    sort: 'score',
+  };
+  function load(key, fallback) {
+    try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch { return fallback; }
+  }
+  function persist() {
+    localStorage.setItem(LS.saved, JSON.stringify([...state.saved]));
+    localStorage.setItem(LS.hidden, JSON.stringify([...state.hidden]));
+    localStorage.setItem(LS.status, JSON.stringify(state.status));
+  }
+  const byId = new Map(JOBS.map(j => [j.id, j]));
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmtDate = iso => {
+    if (!iso) return '';
+    const d = new Date(iso + 'T00:00:00');
+    if (isNaN(d)) return '';
+    return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+  };
+  const ago = iso => {
+    if (!iso) return '';
+    const d = new Date(iso + 'T00:00:00');
+    if (isNaN(d)) return '';
+    const days = Math.max(0, Math.round((Date.now() - d.getTime()) / 86400000));
+    return days === 0 ? "aujourd'hui" : days === 1 ? 'hier' : `il y a ${days} j`;
+  };
+  const ringColor = p => p >= 75 ? 'var(--pink-strong)' : p >= 55 ? 'var(--pink)' : '#d9b9c6';
+  const isNew = j => j.days_old !== null && j.days_old !== undefined && j.days_old <= 3;
+
+  const STATUSES = [
+    { id: 'todo', label: 'À postuler' },
+    { id: 'applied', label: 'Postulée' },
+    { id: 'interview', label: 'Entretien' },
+    { id: 'offer', label: 'Offre' },
+    { id: 'rejected', label: 'Refusée' },
+  ];
+
+  function card(j, featured = false) {
+    const saved = state.saved.has(j.id);
+    return `
+    <article class="job${featured ? ' featured' : ''}" data-id="${esc(j.id)}">
+      <div class="job-head">
+        <div class="ring" style="--p:${j.score || 0};--c:${ringColor(j.score || 0)}"><span>${j.score || 0}</span></div>
+        <div class="job-title">
+          ${featured ? '<p class="featured-label">le coup de cœur du jour</p>' : ''}
+          <h3>${esc(j.title)}</h3>
+          <p class="job-company">${esc(j.company)}</p>
+        </div>
+        <button class="icon-btn ${saved ? 'on' : ''}" data-act="save" title="${saved ? 'Retirer' : 'Garder'}">${saved ? '♥' : '♡'}</button>
+      </div>
+      <div class="meta">
+        <span class="pill lane" style="--lane:${esc(j.lane_color || '#f7a8c4')}">${esc(j.lane)}</span>
+        ${j.contract ? `<span class="pill">${esc(j.contract)}</span>` : ''}
+        ${isNew(j) ? '<span class="pill new">Nouveau</span>' : ''}
+        <span class="pill">${esc(j.location || 'Paris')}${j.date_posted ? ' · ' + ago(j.date_posted) : ''}</span>
+      </div>
+      <div class="reasons">${(j.reasons || []).slice(0, 5).map(r => `<span class="reason">${esc(r)}</span>`).join('')}</div>
+      <div class="job-actions">
+        <a class="btn primary" href="${esc(j.url)}" target="_blank" rel="noopener">Voir l'offre ↗</a>
+        <button class="btn ghost ${state.status[j.id] ? 'on' : ''}" data-act="applied">${state.status[j.id] ? '✓ ' + statusLabel(state.status[j.id]) : "J'ai postulé"}</button>
+        <button class="btn ghost" data-act="hide">Masquer</button>
+      </div>
+    </article>`;
+  }
+  function statusLabel(id) { return (STATUSES.find(s => s.id === id) || {}).label || ''; }
+
+  function visibleJobs() {
+    return JOBS.filter(j => !state.hidden.has(j.id));
+  }
+  function filtered() {
+    let list = visibleJobs().filter(j =>
+      (state.lane === 'Toutes' || j.lane === state.lane) &&
+      (!state.query || (j.title + ' ' + j.company + ' ' + (j.description || '')).toLowerCase().includes(state.query))
+    );
+    if (state.sort === 'date') list.sort((a, b) => (b.date_posted || '').localeCompare(a.date_posted || '') || b.score - a.score);
+    else list.sort((a, b) => b.score - a.score || (b.date_posted || '').localeCompare(a.date_posted || ''));
+    return list;
+  }
+
+  function renderDiscover() {
+    const list = filtered();
+    const [first, ...rest] = list;
+    $('#discover-grid').innerHTML = (first ? card(first, true) : '') + rest.map(j => card(j)).join('');
+    $('#discover-empty').hidden = list.length > 0;
+  }
+  function renderSaved() {
+    const list = visibleJobs().filter(j => state.saved.has(j.id));
+    list.sort((a, b) => Number(Boolean(state.status[b.id])) - Number(Boolean(state.status[a.id])) || b.score - a.score);
+    $('#saved-grid').innerHTML = list.map(card).join('');
+    $('#saved-empty').hidden = list.length > 0;
+  }
+  function renderBoard() {
+    const tracked = visibleJobs().filter(j => state.saved.has(j.id) || state.status[j.id]);
+    const board = $('#board');
+    board.innerHTML = STATUSES.map(s => {
+      const items = tracked.filter(j => (state.status[j.id] || 'todo') === s.id);
+      return `<div class="col"><h4>${s.label}<span class="n">${items.length}</span></h4>${items.map(j => `
+        <div class="mini" data-id="${esc(j.id)}">
+          <h5>${esc(j.title)}</h5>
+          <p>${esc(j.company)}${j.location ? ' · ' + esc(j.location) : ''}</p>
+          <div class="row">
+            <select data-act="status">${STATUSES.map(o => `<option value="${o.id}" ${(state.status[j.id] || 'todo') === o.id ? 'selected' : ''}>${o.label}</option>`).join('')}</select>
+            <a href="${esc(j.url)}" target="_blank" rel="noopener">voir ↗</a>
+          </div>
+        </div>`).join('') || '<div class="empty" style="padding:14px 8px;font-size:.75rem">Vide</div>'}</div>`;
+    }).join('');
+    $('#apps-empty').hidden = tracked.length > 0;
+    board.hidden = tracked.length === 0;
+  }
+  function renderProfile() {
+    const groups = Object.entries(PROFILE.skills || {}).map(([name, items]) =>
+      `<div class="skill-group"><h3>${esc(name)}</h3>${items.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>`).join('');
+    $('#profile-panel').innerHTML = `
+      <h2>${esc(PROFILE.display_name || 'Lina')}</h2>
+      <p class="sub">${esc(PROFILE.headline || '')} · ${esc(PROFILE.location || 'Paris')}</p>
+      <p class="pitch">${esc(PROFILE.pitch || '')}</p>
+      <div class="looking"><strong>Ce que je cherche&nbsp;:</strong> ${esc(PROFILE.looking_for || '')}</div>
+      <div class="skills">${groups}</div>
+      <p class="langs">Langues&nbsp;: ${esc((PROFILE.languages || []).join(' · '))}</p>
+      ${state.hidden.size ? `<p class="langs">${state.hidden.size} offre${state.hidden.size > 1 ? 's' : ''} masquée${state.hidden.size > 1 ? 's' : ''} <button class="btn ghost small" data-act="unhide-all">Tout réafficher</button></p>` : ''}`;
+  }
+  function renderCounts() {
+    $('#c-discover').textContent = visibleJobs().length || '';
+    $('#c-saved').textContent = [...state.saved].filter(id => byId.has(id) && !state.hidden.has(id)).length || '';
+    $('#c-apps').textContent = visibleJobs().filter(j => state.status[j.id]).length || '';
+  }
+  function renderAll() { renderDiscover(); renderSaved(); renderBoard(); renderCounts(); renderProfile(); }
+
+  function setStatus(id, status) {
+    if (!status || status === 'todo') delete state.status[id];
+    else state.status[id] = status;
+    if (status) state.saved.add(id);
+    persist(); renderAll();
+  }
+
+  document.addEventListener('click', e => {
+    const tab = e.target.closest('.tab');
+    if (tab) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === tab));
+      document.querySelectorAll('[data-panel]').forEach(p => p.hidden = p.dataset.panel !== tab.dataset.tab);
+      return;
+    }
+    const chip = e.target.closest('.chip');
+    if (chip) {
+      state.lane = chip.dataset.lane;
+      document.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c === chip));
+      renderDiscover();
+      return;
+    }
+    const btn = e.target.closest('[data-act]');
+    if (!btn) return;
+    if (btn.dataset.act === 'unhide-all') {
+      state.hidden.clear(); persist(); renderProfile(); renderAll(); return;
+    }
+    const holder = btn.closest('[data-id]');
+    const id = holder && holder.dataset.id;
+    if (!id) return;
+    const act = btn.dataset.act;
+    if (act === 'save') {
+      state.saved.has(id) ? state.saved.delete(id) : state.saved.add(id);
+      if (!state.saved.has(id)) delete state.status[id];
+      persist(); renderAll();
+    } else if (act === 'applied') {
+      setStatus(id, state.status[id] ? undefined : 'applied');
+    } else if (act === 'hide') {
+      state.hidden.add(id);
+      persist(); renderAll();
+    }
+  });
+  document.addEventListener('change', e => {
+    const sel = e.target.closest('select[data-act="status"]');
+    if (!sel) return;
+    const id = sel.closest('[data-id]').dataset.id;
+    setStatus(id, sel.value);
+  });
+  $('#search').addEventListener('input', e => { state.query = e.target.value.trim().toLowerCase(); renderDiscover(); });
+  $('#sort').addEventListener('change', e => { state.sort = e.target.value; renderDiscover(); });
+
+  // init
+  const hour = new Date().getHours();
+  $('#greeting').innerHTML = `${hour < 12 ? 'Bonjour' : hour < 18 ? 'Coucou' : 'Bonsoir'} <span>Lina</span>, voici ce qui t'attend.`;
+  const ts = $('#updated').dataset.ts;
+  const d = ts ? new Date(ts) : new Date();
+  $('#updated').textContent = isNaN(d) ? "aujourd'hui" : d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+  $('#lane-filters').innerHTML = ['Toutes', ...LANES].map(l =>
+    `<button class="chip ${l === 'Toutes' ? 'active' : ''}" data-lane="${esc(l)}">${esc(l)}</button>`).join('');
+  renderProfile();
+  renderAll();
+})();
+</script>
+</body>
+</html>

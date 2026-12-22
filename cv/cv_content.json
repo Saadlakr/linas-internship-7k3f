@@ -1,0 +1,91 @@
+{
+  "name": "LINA YEOU",
+  "tagline": "MARKETING DIGITAL · TRANSFORMATION DIGITALE · PRODUCT MANAGEMENT",
+  "contact": "Paris, France | linkedin.com/in/lina-yeou",
+  "availability": "Stage de fin d'études de 6 mois à partir d'avril 2027",
+  "sections": [
+    {
+      "title": "PROFIL",
+      "type": "paragraph",
+      "text": "Étudiante en MSc Data Marketing et Programme Grande École à NEOMA Business School (diplôme prévu en 2027), avec une expérience en product management et data marketing chez Transatel (groupe NTT DATA) et en conseil marketing digital chez DPR Group. À l'aise pour faire le lien entre équipes métiers et IT, piloter des projets en agile, analyser des données (Power BI, SQL, Google Analytics) et accompagner le changement. Français, arabe et anglais courants ; je recherche un stage de fin d'études de 6 mois à partir d'avril 2027 en marketing digital, transformation digitale ou product management."
+    },
+    {
+      "title": "EXPÉRIENCE PROFESSIONNELLE",
+      "type": "entries",
+      "entries": [
+        {
+          "heading": "Assistante marketing data | Transatel (groupe NTT DATA) – Paris, France",
+          "dates": "mars 2026 – août 2026",
+          "bullets": [
+            "Amélioration du chatbot IA Ubi : analyse des conversations, enrichissement de la base de connaissances et tests des réponses.",
+            "Conception de tableaux de bord Power BI (activations, utilisateurs actifs, satisfaction) sur plus de 200 marchés, offrant une vue unique de la performance aux équipes produit, marketing et BI.",
+            "Analyse des parcours digitaux (Google Analytics) et optimisation du tunnel d'achat, avec une conversion en hausse de 5 à 10 %.",
+            "Synthèse des analyses en recommandations d'aide à la décision (PowerPoint) pour les équipes produit, marketing et BI."
+          ]
+        },
+        {
+          "heading": "Assistante product manager | Transatel (groupe NTT DATA) – Paris, France",
+          "dates": "sept. 2025 – févr. 2026",
+          "bullets": [
+            "Recueil des besoins métiers auprès du service client et priorisation du backlog en environnement agile (Jira, Confluence).",
+            "Animation d'ateliers avec les développeurs et le designer UX/UI, en coordination avec les équipes produit et marketing.",
+            "Suivi de la roadmap et des livraisons ; contribution au déploiement d'Ubiclub (fidélité) et du multi-SIM (CRM Brevo).",
+            "Rédaction des spécifications fonctionnelles des workflows de l'app et du site Ubigi (plus de 3 millions de clients) et création de 50 tutoriels vidéo.",
+            "Benchmarks concurrentiels et analyse des parcours utilisateurs pour proposer de nouvelles fonctionnalités."
+          ]
+        },
+        {
+          "heading": "Consultante stagiaire marketing digital | DPR Group – Casablanca, Maroc",
+          "dates": "avr. 2024 – juil. 2024",
+          "bullets": [
+            "Benchmarks, recommandations de plans de contenus et d'influence, contribution à des réponses à appels d'offres 360°.",
+            "Reportings mensuels de performance social media (portée, engagement, abonnés) et restitutions PowerPoint aux clients.",
+            "Campagnes 360° pour 10 marques multisectorielles (Nutella, Accor, Neutrogena, BMCE Bank)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "FORMATION",
+      "type": "entries",
+      "entries": [
+        {
+          "heading": "NEOMA Business School | Programme Grande École & MSc Data Marketing – Reims, France",
+          "dates": "2024 – 2027",
+          "bullets": ["Cours : data analytics, data science, AI in marketing, strategy, consumer behavior."]
+        },
+        {
+          "heading": "Université Lumière Lyon 2 | Licence en Information-Communication – Lyon, France",
+          "dates": "2021 – 2024",
+          "bullets": ["Cours : communication corporate, digital branding, marketing, e-commerce."]
+        }
+      ]
+    },
+    {
+      "title": "ASSOCIATIONS ET MISSIONS DE CONSEIL",
+      "type": "bullets",
+      "bullets": [
+        "Dorovia Capital Partners, pôle communication (2025 – aujourd'hui) : gestion des réseaux sociaux et de la newsletter d'un fonds d'investissement étudiant.",
+        "Bureau de l'International, pôle événementiel (2024 – aujourd'hui) : organisation d'événements sportifs, culturels et sociaux pour les étudiants internationaux.",
+        "Incubateur Lumière, Lyon (2023) : mission de conseil pour un projet de vélos – étude de la cible, de la concurrence et du marché, définition du business model."
+      ]
+    },
+    {
+      "title": "COMPÉTENCES",
+      "type": "lines",
+      "lines": [
+        "Marketing & Produit : marketing digital, gestion de produit, priorisation de backlog, spécifications fonctionnelles, animation d'ateliers, conduite du changement, gestion de projet, Agile (Scrum).",
+        "Data & Reporting : Power BI, SQL, Google Analytics, Contentsquare, Talkwalker, Excel.",
+        "Outils : Jira, Confluence, Figma, Brevo (CRM), PowerPoint, IA générative.",
+        "Soft skills : esprit d'analyse et de synthèse, rigueur, organisation, communication, esprit d'équipe, force de proposition."
+      ]
+    },
+    {
+      "title": "LANGUES",
+      "type": "lines",
+      "lines": [
+        "Français : C2 | Anglais : C2 (TOEIC 990/990) | Arabe : C2 | Espagnol : B1"
+      ]
+    }
+  ]
+}

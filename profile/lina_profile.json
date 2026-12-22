@@ -1,0 +1,97 @@
+{
+  "display_name": "Lina",
+  "headline": "Étudiante NEOMA · MSc Data Marketing",
+  "location": "Paris",
+  "pitch": "Je fais le lien entre équipes métiers et IT sur des projets digitaux, data et IA. Un an chez Transatel (NTT DATA) en product management et data marketing, un stage en conseil chez DPR Group : je cherche un stage de fin d'études de 6 mois à partir d'avril 2027, à Paris ou en Île-de-France, en marketing digital, transformation digitale ou product management.",
+  "search": {
+    "locations": ["Paris, France"],
+    "country_indeed": "france",
+    "results_per_query": 30,
+    "hours_old": 504,
+    "max_kept": 120,
+    "lanes": {
+      "Marketing digital": {
+        "weight": 1.0,
+        "queries": ["stage marketing digital", "stage marketing communication"],
+        "keywords": ["marketing digital", "marketing", "communication", "crm", "growth", "seo", "sea", "social media", "community manager", "content", "e-commerce", "emailing", "brand", "campagne", "acquisition"]
+      },
+      "Transformation digitale": {
+        "weight": 0.95,
+        "queries": ["stage transformation digitale", "stage conduite du changement"],
+        "keywords": ["transformation digitale", "conduite du changement", "digitalisation", "change management", "pmo", "consultant", "conseil", "innovation", "projet digital"]
+      },
+      "Product management": {
+        "weight": 0.9,
+        "queries": ["stage product manager", "stage product owner"],
+        "keywords": ["product manager", "product owner", "produit", "backlog", "agile", "scrum", "ux", "user story", "roadmap", "user research"]
+      },
+      "Data marketing & BI": {
+        "weight": 0.85,
+        "queries": ["stage data marketing", "stage data analyst"],
+        "keywords": ["data marketing", "data analyst", "business intelligence", "power bi", "sql", "dashboard", "tableau de bord", "analytics", "kpi", "data"]
+      }
+    }
+  },
+  "skills": {
+    "Data & reporting": ["Power BI", "SQL", "Google Analytics", "Contentsquare", "Talkwalker", "Excel"],
+    "Outils": ["Jira", "Confluence", "Figma", "Brevo", "PowerPoint", "IA générative"],
+    "Méthodes": ["gestion de projet", "agile", "scrum", "spécifications fonctionnelles", "conduite du changement", "animation d'ateliers"],
+    "Soft skills": ["communication", "esprit d'analyse", "rigueur", "organisation", "esprit d'équipe"]
+  },
+  "experience": [
+    {
+      "company": "Transatel (groupe NTT DATA)",
+      "role": "Assistante marketing data",
+      "period": "mars 2026 – août 2026",
+      "location": "Paris",
+      "highlights": [
+        "Amélioration du chatbot IA Ubi : analyse des conversations, enrichissement de la base de connaissances, tests des réponses.",
+        "Tableaux de bord Power BI (activations, utilisateurs actifs, satisfaction) sur plus de 200 marchés pour les équipes produit, marketing et BI.",
+        "Analyse des parcours digitaux (Google Analytics) et optimisation du tunnel d'achat (conversion +5 à 10 %)."
+      ]
+    },
+    {
+      "company": "Transatel (groupe NTT DATA)",
+      "role": "Assistante product manager",
+      "period": "septembre 2025 – février 2026",
+      "location": "Paris",
+      "highlights": [
+        "Recueil des besoins métiers et priorisation du backlog en agile (Jira, Confluence).",
+        "Animation d'ateliers avec développeurs et designer UX/UI, suivi de la roadmap et des livraisons.",
+        "Rédaction des spécifications fonctionnelles de l'app et du site Ubigi (plus de 3 millions de clients) ; 50 tutoriels vidéo.",
+        "Contribution au déploiement d'Ubiclub (fidélité) et du multi-SIM (CRM Brevo)."
+      ]
+    },
+    {
+      "company": "DPR Group",
+      "role": "Consultante stagiaire en marketing digital",
+      "period": "avril 2024 – juillet 2024",
+      "location": "Casablanca",
+      "highlights": [
+        "Benchmarks, recommandations de plans de contenus et d'influence, réponses à appels d'offres 360°.",
+        "Reportings mensuels de performance social media et restitutions PowerPoint pour 10 marques multisectorielles."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "NEOMA Business School",
+      "degree": "Programme Grande École & MSc Data Marketing",
+      "period": "septembre 2024 – 2027",
+      "location": "Reims"
+    },
+    {
+      "school": "Université Lumière Lyon 2",
+      "degree": "Licence Information-Communication",
+      "period": "septembre 2021 – août 2024",
+      "location": "Lyon"
+    }
+  ],
+  "associations": [
+    "Dorovia Capital Partners – pôle communication (réseaux sociaux, newsletter)",
+    "Bureau de l'International – pôle événementiel",
+    "Incubateur Lumière (Lyon) – mission de conseil, projet de vélos"
+  ],
+  "languages": ["Français (C2)", "Arabe (C2)", "Anglais (C2, TOEIC 990)", "Espagnol (B1)"],
+  "looking_for": "Stage de fin d'études · 6 mois · à partir d'avril 2027 · Paris / Île-de-France"
+}

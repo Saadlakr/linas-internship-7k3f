@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+cv/contact.local.json
+cv/*.docx
+cv/*.pdf
+cv/preview_*.png
