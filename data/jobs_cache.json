@@ -10,8 +10,8 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Product management",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 78,
   "lane": "Product management",
   "lane_color": "#9fd4c4",
@@ -20,7 +20,7 @@
    "spécifications fonctionnelles",
    "organisation"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Product management",
@@ -51,11 +51,41 @@
    "communication",
    "organisation"
   ],
-  "days_old": 1,
+  "days_old": 2,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
    "communication",
+   "organisation",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "9500bd1ab868",
+  "title": "Deloitte Capital Humain  - Stage Conseil en organisation, conduite du changement, stratégie sociale et digital RH F/H",
+  "company": "Deloitte",
+  "location": "La Défense, Île-de-France, France",
+  "url": "https://www.linkedin.com/jobs/view/4464528932",
+  "description": "",
+  "date_posted": "2026-12-27",
+  "contract": "",
+  "source": "Linkedin",
+  "lane_hint": "Transformation digitale",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 78,
+  "lane": "Transformation digitale",
+  "lane_color": "#c9b8f0",
+  "matched_skills": [
+   "conduite du changement",
+   "organisation"
+  ],
+  "days_old": 1,
+  "reasons": [
+   "Poste junior / stage",
+   "Transformation digitale",
+   "conduite du changement",
    "organisation",
    "À Paris / IDF",
    "Publié récemment"
@@ -81,7 +111,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -102,8 +132,8 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 75,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
@@ -111,96 +141,12 @@
    "Google Analytics",
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
    "Google Analytics",
    "communication",
-   "À Paris / IDF",
-   "Publié récemment"
-  ]
- },
- {
-  "id": "52a121d6f85c",
-  "title": "Assistant(e) Marketing et Communication",
-  "company": "Madcow Entertainment Teknofun",
-  "location": "Paris, Île-de-France, France",
-  "url": "https://fr.indeed.com/viewjob?jk=696611132643f994",
-  "description": "MADCOW ENTERTAINMENT TEKNOFUN\n  \n  \n75008 Paris\n  \nFrance\n\nDate : 24.12.2026\n  \nReference : AFJV-SCOM338-29274\n\n**Madcow Entertainment Teknofun**\n---------------------------------\n\nCréée en 2006, Madcow Entertainment développe et commercialise une gamme complète de produits, figurines de collection, produits interactifs et multimédias.\n  \nL'entreprise a su s'imposer auprès de licences majeures de la pop culture japonaise.\n  \nCes licences ont désormais rejoint le catalogue international Teknofun : Pokémon, Hello Kitty, Dragon Ball, One Piece, Naruto, Demon Slayer, Hunter X Hunter, et bien d'autres.\n  \n  \nMadcow Entertainment France souhaite proposer des produits de qualité aux jeunes geeks en quête de produits originaux, au niveau international.\n  \nSite : www.teknofun-entertainment.com\n\n  \n\n0 candidate • Internship Saint-Jean-de-Luz (64)\n\n### **Internship Description**\n\nEn étroite collaboration avec notre Directeur Marketing, tu prendras part à toutes les étapes du marketing de nos produits : analyse du marché, conception du plan marketing, production des éléments de communication, et soutien à la commercialisation.\n  \n  \nIntégré(e) à l'équipe, ton rôle s'articulera autour des missi",
-  "date_posted": "2026-12-24",
-  "contract": "Stage",
-  "source": "Indeed",
-  "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
-  "score": 75,
-  "lane": "Marketing digital",
-  "lane_color": "#f7a8c4",
-  "matched_skills": [
-   "communication"
-  ],
-  "days_old": 3,
-  "reasons": [
-   "Poste junior / stage",
-   "Marketing digital",
-   "communication",
-   "À Paris / IDF",
-   "Publié récemment"
-  ]
- },
- {
-  "id": "ce4b33108ea9",
-  "title": "Stage développeur / consultant décisionnel BI DATA IA",
-  "company": "Aldecis",
-  "location": "Paris 11e, Île-de-France, France",
-  "url": "https://fr.indeed.com/viewjob?jk=3898c915a48b2074",
-  "description": "Fondée en 2002, ALDECIS dispose d’un savoir-faire reconnu par le marché sur :\n\nLes solutions fonctionnelles décisionnelles d’analyse et de simulations (préparation budgétaire, atterrissages de fin d’exercice, plan à moyen terme, prévisions de grilles tarifaires, simulations de coûts…), pour les contrôleurs de gestion et les directeurs financiers.  \nLes Tableaux de bord évolués incluant des représentations graphiques professionnelles (ex.: EIS, Balanced ScoreCard, tableaux de bord de Direction Générale...).\n\nAldecis a été un des premiers intégrateurs sur TM1, avec une expertise de plus de 15 ans sur les solutions Olap appelées « In-Memory ». Aldecis est aussi reconnue par Microsoft pour avoir été un des premiers partenaires quant à son offre décisionnelle (autour de SQL Server).\n\nFort de ses expériences dans le secteur, Aldecis conçoit un outil technologique disruptif depuis plusieurs années en interne utilisant l'IA ainsi que d'autres langages informatiques récents, proposant une nouvelle dimension aux offres d'analyse des données décisionnelles. La proposition de stage permet d'accompagner ce travail , dans une équipe composée de jeunes ingénieurs, développeurs ou consultants, et ",
-  "date_posted": "2026-12-24",
-  "contract": "CDI · Stage",
-  "source": "Indeed",
-  "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 75,
-  "lane": "Data marketing & BI",
-  "lane_color": "#f2c48d",
-  "matched_skills": [
-   "SQL"
-  ],
-  "days_old": 3,
-  "reasons": [
-   "Poste junior / stage",
-   "Data marketing & BI",
-   "SQL",
-   "À Paris / IDF",
-   "Publié récemment"
-  ]
- },
- {
-  "id": "d0f5cf7276e9",
-  "title": "Stage – Marketing digital & IA générative",
-  "company": "OCARIO",
-  "location": "Paris, Île-de-France, France",
-  "url": "https://fr.indeed.com/viewjob?jk=f246818585b986a0",
-  "description": "**L'entreprise**\n\nOCARIO est une société axée sur deux pôles :\n\n* Des prestations de conseil et de support auprès de différentes sociétés de production en cinéma et audiovisuel, principalement sur les questions budgétaires, financières et administratives.\n* L'offre de solutions en ligne pour les professionnels du secteur, en particulier CrewHubs, une application destinée à la gestion des paiements sur les tournages, un site web spécialisé (Fimsta) et une application de suivi des projets de production, en cours de développement.\n\n**Poste**\n\nDans le cadre du développement de ces outils auprès des sociétés de production et des utilisateurs du secteur, nous sommes à la recherche d'un.e stagiaire.\n\nLa mission consistera principalement en :\n\n* la promotion de nos outils, CrewHubs et Fimsta : pages LinkedIn, contenus, visuels et vidéos\n* le développement commercial et la relation avec les utilisateurs : prospection, démonstrations, accompagnement client\n* la recherche et la mise à jour de données relatives à la production de films (aides, financements, prestataires, etc.) pour Fimsta, et le relationnel avec les organismes concernés\n* l'assistance ponctuelle du dirigeant sur ses missions d",
-  "date_posted": "2026-12-24",
-  "contract": "Stage",
-  "source": "Indeed",
-  "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 75,
-  "lane": "Marketing digital",
-  "lane_color": "#f7a8c4",
-  "matched_skills": [
-   "IA générative"
-  ],
-  "days_old": 3,
-  "reasons": [
-   "Poste junior / stage",
-   "Marketing digital",
-   "IA générative",
    "À Paris / IDF",
    "Publié récemment"
   ]
@@ -226,7 +172,7 @@
    "PowerPoint",
    "communication"
   ],
-  "days_old": 20,
+  "days_old": 21,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -247,8 +193,8 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 73,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
@@ -257,7 +203,7 @@
    "SQL",
    "esprit d'équipe"
   ],
-  "days_old": 18,
+  "days_old": 19,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -265,36 +211,6 @@
    "SQL",
    "esprit d'équipe",
    "À Paris / IDF"
-  ]
- },
- {
-  "id": "9cb99a4c3ffe",
-  "title": "Stage 2 mois – Opérations, Vidéo & Réseaux Sociaux (H/F)",
-  "company": "3E (E.design)",
-  "location": "Paris, Île-de-France, France",
-  "url": "https://fr.indeed.com/viewjob?jk=240f49ee74e84443",
-  "description": "À propos de nous\n\n3E TECH est une entreprise tech spécialisée dans la transformation digitale de la restauration en France : logiciels de caisse (MyCaisse), paiement, commande en ligne et outils marketing pour les restaurants. Nous réalisons aussi des shootings photo et vidéo pour nos clients restaurateurs.\n\nTes missions\n\n- Tourner et monter des vidéos courtes (Reels, TikTok, Shorts) : chez nos clients restaurateurs, présentation de nos produits, coulisses\n\n- Gérer et animer nos réseaux sociaux (Instagram, TikTok, LinkedIn, Facebook ; WeChat / Xiaohongshu pour les profils sinophones) : calendrier éditorial, publications, légendes, community management\n\n- Participer aux opérations : organisation des tournages, suivi des clients, coordination avec l'équipe commerciale\n\n- Suivre les performances (vues, engagement) et proposer de nouvelles idées de contenu\n\nProfil recherché\n\n- Étudiant(e) en communication, marketing digital, audiovisuel ou domaine similaire\n\n- À l'aise devant et derrière la caméra : tu seras amené(e) à apparaître à l'image dans nos vidéos\n\n- Maîtrise d'un outil de montage (CapCut, Premiere Pro…) et sens de l'esthétique\n\n- Disponibilité certains week-ends pour des tourn",
-  "date_posted": "2026-12-24",
-  "contract": "Stage",
-  "source": "Indeed",
-  "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 73,
-  "lane": "Marketing digital",
-  "lane_color": "#f7a8c4",
-  "matched_skills": [
-   "communication",
-   "organisation"
-  ],
-  "days_old": 3,
-  "reasons": [
-   "Poste junior / stage",
-   "Marketing digital",
-   "communication",
-   "organisation",
-   "À Paris / IDF",
-   "Publié récemment"
   ]
  },
  {
@@ -317,7 +233,7 @@
    "gestion de projet",
    "spécifications fonctionnelles"
   ],
-  "days_old": 12,
+  "days_old": 13,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -337,8 +253,8 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
@@ -346,7 +262,7 @@
    "gestion de projet",
    "spécifications fonctionnelles"
   ],
-  "days_old": 12,
+  "days_old": 13,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -375,41 +291,13 @@
    "communication",
    "organisation"
   ],
-  "days_old": 9,
+  "days_old": 10,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
    "communication",
    "organisation",
    "À Paris / IDF"
-  ]
- },
- {
-  "id": "0c75309be6b5",
-  "title": "Stage - Marketing Opérationnel & Communication H/F",
-  "company": "Hellowork",
-  "location": "Aubervilliers, Île-de-France, France",
-  "url": "https://fr.indeed.com/viewjob?jk=ba84c6320d0c119b",
-  "description": "Description\n\nVeolia, leader mondial des services à l'environnement, participe chaque jour à construire la sécurité environnementale. Présent sur les cinq continents, le groupe dépollue, décarbone et régénère les ressources à travers des solutions concrètes combinant ses expertises dans le domaine de l'eau, des déchets et de l'énergie.\n  \n  \nPartenaire de nombreux industriels et collectivités, l'Activité Recyclage & Valorisation, entité du groupe Veolia, a pour ambition de devenir le producteur de ressources renouvelables de référence en France. Nous proposons une gamme complète de solutions innovantes à toutes les étapes du cycle des déchets, de leur collecte à leur transformation et valorisation en matière et en énergie, grâce aux étapes de tri et de traitement.\n\nPoste\n\nRattaché(e) à l'équipe marketing opérationnel, vous serez amené(e) à contribuer à la mise en oeuvre des actions de communication et de support aux équipes commerciales.\n  \n  \nVos missions seront les suivantes :\n  \n  \n\n* Répondre aux demandes de création d'affiches et de supports de communication à partir de templates existants, dans le cadre de l'offre d'accompagnement au tri\n* Accompagner les équipes commerciales ",
-  "date_posted": "2026-12-20",
-  "contract": "Stage",
-  "source": "Indeed",
-  "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 72,
-  "lane": "Marketing digital",
-  "lane_color": "#f7a8c4",
-  "matched_skills": [
-   "communication"
-  ],
-  "days_old": 7,
-  "reasons": [
-   "Poste junior / stage",
-   "Marketing digital",
-   "communication",
-   "À Paris / IDF",
-   "Publié récemment"
   ]
  },
  {
@@ -431,7 +319,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -451,15 +339,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [
    "gestion de projet"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -487,7 +375,7 @@
   "matched_skills": [
    "Power BI"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -515,7 +403,7 @@
   "matched_skills": [
    "Power BI"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -543,7 +431,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -571,7 +459,7 @@
   "matched_skills": [
    "SQL"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -599,7 +487,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -627,7 +515,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -655,7 +543,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -675,15 +563,15 @@
   "contract": "CDI",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -711,7 +599,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -739,7 +627,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -767,7 +655,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -795,7 +683,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -815,15 +703,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -843,15 +731,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -871,15 +759,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [
    "Power BI"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -889,51 +777,85 @@
   ]
  },
  {
-  "id": "6fc9ef5858ff",
-  "title": "Consultant en Transformation Digitale - Stage de fin d’études (H/F)",
-  "company": "Devoteam Digital Impulse",
-  "location": "Levallois-Perret, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4497302763",
-  "description": "",
+  "id": "52a121d6f85c",
+  "title": "Assistant(e) Marketing et Communication",
+  "company": "Madcow Entertainment Teknofun",
+  "location": "Paris, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=696611132643f994",
+  "description": "MADCOW ENTERTAINMENT TEKNOFUN\n  \n  \n75008 Paris\n  \nFrance\n\nDate : 24.12.2026\n  \nReference : AFJV-SCOM338-29274\n\n**Madcow Entertainment Teknofun**\n---------------------------------\n\nCréée en 2006, Madcow Entertainment développe et commercialise une gamme complète de produits, figurines de collection, produits interactifs et multimédias.\n  \nL'entreprise a su s'imposer auprès de licences majeures de la pop culture japonaise.\n  \nCes licences ont désormais rejoint le catalogue international Teknofun : Pokémon, Hello Kitty, Dragon Ball, One Piece, Naruto, Demon Slayer, Hunter X Hunter, et bien d'autres.\n  \n  \nMadcow Entertainment France souhaite proposer des produits de qualité aux jeunes geeks en quête de produits originaux, au niveau international.\n  \nSite : www.teknofun-entertainment.com\n\n  \n\n• Internship Saint-Jean-de-Luz (64)\n\n### **Internship Description**\n\nEn étroite collaboration avec notre Directeur Marketing, tu prendras part à toutes les étapes du marketing de nos produits : analyse du marché, conception du plan marketing, production des éléments de communication, et soutien à la commercialisation.\n  \n  \nIntégré(e) à l'équipe, ton rôle s'articulera autour des missions suivante",
   "date_posted": "2026-12-24",
-  "contract": "",
-  "source": "Linkedin",
-  "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "contract": "Stage",
+  "source": "Indeed",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
-  "lane": "Transformation digitale",
-  "lane_color": "#c9b8f0",
-  "matched_skills": [],
-  "days_old": 3,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [
+   "communication"
+  ],
+  "days_old": 4,
   "reasons": [
    "Poste junior / stage",
-   "Transformation digitale",
+   "Marketing digital",
+   "communication",
    "À Paris / IDF",
    "Publié récemment"
   ]
  },
  {
-  "id": "6aeb9526907d",
-  "title": "STAGE - Chargé de Campagnes Marketing Digital (F/H)",
-  "company": "Dassault Systèmes",
-  "location": "Vélizy-Villacoublay, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4482095366",
-  "description": "",
+  "id": "ce4b33108ea9",
+  "title": "Stage développeur / consultant décisionnel BI DATA IA",
+  "company": "Aldecis",
+  "location": "Paris 11e, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=3898c915a48b2074",
+  "description": "Fondée en 2002, ALDECIS dispose d’un savoir-faire reconnu par le marché sur :\n\nLes solutions fonctionnelles décisionnelles d’analyse et de simulations (préparation budgétaire, atterrissages de fin d’exercice, plan à moyen terme, prévisions de grilles tarifaires, simulations de coûts…), pour les contrôleurs de gestion et les directeurs financiers.  \nLes Tableaux de bord évolués incluant des représentations graphiques professionnelles (ex.: EIS, Balanced ScoreCard, tableaux de bord de Direction Générale...).\n\nAldecis a été un des premiers intégrateurs sur TM1, avec une expertise de plus de 15 ans sur les solutions Olap appelées « In-Memory ». Aldecis est aussi reconnue par Microsoft pour avoir été un des premiers partenaires quant à son offre décisionnelle (autour de SQL Server).\n\nFort de ses expériences dans le secteur, Aldecis conçoit un outil technologique disruptif depuis plusieurs années en interne utilisant l'IA ainsi que d'autres langages informatiques récents, proposant une nouvelle dimension aux offres d'analyse des données décisionnelles. La proposition de stage permet d'accompagner ce travail , dans une équipe composée de jeunes ingénieurs, développeurs ou consultants, et ",
   "date_posted": "2026-12-24",
-  "contract": "",
-  "source": "Linkedin",
+  "contract": "CDI · Stage",
+  "source": "Indeed",
+  "lane_hint": "Data marketing & BI",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 72,
+  "lane": "Data marketing & BI",
+  "lane_color": "#f2c48d",
+  "matched_skills": [
+   "SQL"
+  ],
+  "days_old": 4,
+  "reasons": [
+   "Poste junior / stage",
+   "Data marketing & BI",
+   "SQL",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "d0f5cf7276e9",
+  "title": "Stage – Marketing digital & IA générative",
+  "company": "OCARIO",
+  "location": "Paris, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=f246818585b986a0",
+  "description": "**L'entreprise**\n\nOCARIO est une société axée sur deux pôles :\n\n* Des prestations de conseil et de support auprès de différentes sociétés de production en cinéma et audiovisuel, principalement sur les questions budgétaires, financières et administratives.\n* L'offre de solutions en ligne pour les professionnels du secteur, en particulier CrewHubs, une application destinée à la gestion des paiements sur les tournages, un site web spécialisé (Fimsta) et une application de suivi des projets de production, en cours de développement.\n\n**Poste**\n\nDans le cadre du développement de ces outils auprès des sociétés de production et des utilisateurs du secteur, nous sommes à la recherche d'un.e stagiaire.\n\nLa mission consistera principalement en :\n\n* la promotion de nos outils, CrewHubs et Fimsta : pages LinkedIn, contenus, visuels et vidéos\n* le développement commercial et la relation avec les utilisateurs : prospection, démonstrations, accompagnement client\n* la recherche et la mise à jour de données relatives à la production de films (aides, financements, prestataires, etc.) pour Fimsta, et le relationnel avec les organismes concernés\n* l'assistance ponctuelle du dirigeant sur ses missions d",
+  "date_posted": "2026-12-24",
+  "contract": "Stage",
+  "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
-  "matched_skills": [],
-  "days_old": 3,
+  "matched_skills": [
+   "IA générative"
+  ],
+  "days_old": 4,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
+   "IA générative",
    "À Paris / IDF",
    "Publié récemment"
   ]
@@ -949,13 +871,13 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [],
-  "days_old": 2,
+  "days_old": 3,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -974,13 +896,13 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [],
-  "days_old": 2,
+  "days_old": 3,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -999,13 +921,13 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 72,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [],
-  "days_old": 2,
+  "days_old": 3,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -1030,7 +952,32 @@
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 2,
+  "days_old": 3,
+  "reasons": [
+   "Poste junior / stage",
+   "Marketing digital",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "0e81a9bd5aae",
+  "title": "Stage Marketing Digital & CRM",
+  "company": "Totemia",
+  "location": "Paris, Île-de-France, France",
+  "url": "https://www.linkedin.com/jobs/view/4504736125",
+  "description": "",
+  "date_posted": "2026-12-27",
+  "contract": "",
+  "source": "Linkedin",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 72,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [],
+  "days_old": 1,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1058,7 +1005,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1087,7 +1034,7 @@
    "Figma",
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1116,7 +1063,7 @@
    "gestion de projet",
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1145,7 +1092,7 @@
    "Power BI",
    "Excel"
   ],
-  "days_old": 23,
+  "days_old": 24,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1174,41 +1121,12 @@
    "Power BI",
    "SQL"
   ],
-  "days_old": 23,
+  "days_old": 24,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
    "Power BI",
    "SQL",
-   "À Paris / IDF"
-  ]
- },
- {
-  "id": "9500bd1ab868",
-  "title": "Deloitte Capital Humain  - Stage Conseil en organisation, conduite du changement, stratégie sociale et digital RH F/H",
-  "company": "Deloitte",
-  "location": "La Défense, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4464528932",
-  "description": "",
-  "date_posted": "2026-12-06",
-  "contract": "",
-  "source": "Linkedin",
-  "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 70,
-  "lane": "Transformation digitale",
-  "lane_color": "#c9b8f0",
-  "matched_skills": [
-   "conduite du changement",
-   "organisation"
-  ],
-  "days_old": 21,
-  "reasons": [
-   "Poste junior / stage",
-   "Transformation digitale",
-   "conduite du changement",
-   "organisation",
    "À Paris / IDF"
   ]
  },
@@ -1232,7 +1150,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 20,
+  "days_old": 21,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1252,8 +1170,8 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 70,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
@@ -1261,7 +1179,7 @@
    "communication",
    "rigueur"
   ],
-  "days_old": 20,
+  "days_old": 21,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1290,7 +1208,7 @@
    "Brevo",
    "communication"
   ],
-  "days_old": 16,
+  "days_old": 17,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1310,8 +1228,8 @@
   "contract": "",
   "source": "Indeed",
   "lane_hint": "Product management",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 70,
   "lane": "Product management",
   "lane_color": "#9fd4c4",
@@ -1321,7 +1239,7 @@
    "communication",
    "rigueur"
   ],
-  "days_old": 13,
+  "days_old": 14,
   "reasons": [
    "Product management",
    "gestion de projet",
@@ -1342,8 +1260,8 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 70,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
@@ -1351,7 +1269,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1381,7 +1299,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1392,29 +1310,31 @@
   ]
  },
  {
-  "id": "87dc12490ec2",
-  "title": "Stage - Assistant·e chargé·e de communication",
-  "company": "Publicis Conseil",
+  "id": "9cb99a4c3ffe",
+  "title": "Stage 2 mois – Opérations, Vidéo & Réseaux Sociaux (H/F)",
+  "company": "3E (E.design)",
   "location": "Paris, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4504989729",
-  "description": "",
+  "url": "https://fr.indeed.com/viewjob?jk=240f49ee74e84443",
+  "description": "À propos de nous\n\n3E TECH est une entreprise tech spécialisée dans la transformation digitale de la restauration en France : logiciels de caisse (MyCaisse), paiement, commande en ligne et outils marketing pour les restaurants. Nous réalisons aussi des shootings photo et vidéo pour nos clients restaurateurs.\n\nTes missions\n\n- Tourner et monter des vidéos courtes (Reels, TikTok, Shorts) : chez nos clients restaurateurs, présentation de nos produits, coulisses\n\n- Gérer et animer nos réseaux sociaux (Instagram, TikTok, LinkedIn, Facebook ; WeChat / Xiaohongshu pour les profils sinophones) : calendrier éditorial, publications, légendes, community management\n\n- Participer aux opérations : organisation des tournages, suivi des clients, coordination avec l'équipe commerciale\n\n- Suivre les performances (vues, engagement) et proposer de nouvelles idées de contenu\n\nProfil recherché\n\n- Étudiant(e) en communication, marketing digital, audiovisuel ou domaine similaire\n\n- À l'aise devant et derrière la caméra : tu seras amené(e) à apparaître à l'image dans nos vidéos\n\n- Maîtrise d'un outil de montage (CapCut, Premiere Pro…) et sens de l'esthétique\n\n- Disponibilité certains week-ends pour des tourn",
   "date_posted": "2026-12-24",
-  "contract": "",
-  "source": "Linkedin",
+  "contract": "Stage",
+  "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 70,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
-   "communication"
+   "communication",
+   "organisation"
   ],
-  "days_old": 3,
+  "days_old": 4,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
    "communication",
+   "organisation",
    "À Paris / IDF",
    "Publié récemment"
   ]
@@ -1438,7 +1358,7 @@
   "matched_skills": [
    "organisation"
   ],
-  "days_old": 13,
+  "days_old": 14,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -1465,7 +1385,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 13,
+  "days_old": 14,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1492,7 +1412,34 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 12,
+  "days_old": 13,
+  "reasons": [
+   "Poste junior / stage",
+   "Marketing digital",
+   "communication",
+   "À Paris / IDF"
+  ]
+ },
+ {
+  "id": "2dea8ff05f28",
+  "title": "Assistant Marketing Opérationnel – Stage OU Alternance F/H",
+  "company": "Popotes",
+  "location": "Paris, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=d19c4a6949744d2a",
+  "description": "*Envie d'apprendre la Communication & le Marketing au cœur d'un groupe de restauration en pleine croissance ? Rejoignez notre équipe Marketing et découvrez le métier de l'intérieur, du contrat à la paie.*\n\n**Qui sommes-nous ?**\n\nPopotes Group réunit deux marques de restauration — Popotes (foodbar & coffee, fait maison) et Jour (bar à salades premium) — en succursales et en franchise, avec l'ambition de grandir fortement dans les prochaines années. Notre conviction : prendre soin de nos clients, mais aussi de celles et ceux qui font vivre nos restaurants. Et l'égalité des chances et la transmission font partie de notre ADN.\n\n**Description du poste**\n------------------------\n\nRattaché·e à l’équipe marketing, tu participeras au déploiement des opérations de JOUR & POPOTES dans les restaurants et en lien avec les équipes siège, opérationnelles et franchisées.\n\n**Accompagner les lancements, les collections et leur communication**\n\n* Participer à la préparation des lancements de collections et des nouveautés produits (rétroplannings, coordination marketing, produit, opérations, achats et fournisseurs).\n* Aider à préparer les supports : menus, affiches, PLV, vitrines et outils pour les éq",
+  "date_posted": "2026-12-15",
+  "contract": "CDI",
+  "source": "Indeed",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 69,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [
+   "communication"
+  ],
+  "days_old": 13,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1511,15 +1458,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 12,
+  "days_old": 13,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1538,15 +1485,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Product management",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 12,
+  "days_old": 13,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1565,15 +1512,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 11,
+  "days_old": 12,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1592,15 +1539,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 11,
+  "days_old": 12,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1627,7 +1574,7 @@
   "matched_skills": [
    "Power BI"
   ],
-  "days_old": 11,
+  "days_old": 12,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1654,7 +1601,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 10,
+  "days_old": 11,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1673,6 +1620,33 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 69,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [
+   "communication"
+  ],
+  "days_old": 11,
+  "reasons": [
+   "Poste junior / stage",
+   "Marketing digital",
+   "communication",
+   "À Paris / IDF"
+  ]
+ },
+ {
+  "id": "0c75309be6b5",
+  "title": "Stage - Marketing Opérationnel & Communication H/F",
+  "company": "Hellowork",
+  "location": "Aubervilliers, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=ba84c6320d0c119b",
+  "description": "Description\n\nVeolia, leader mondial des services à l'environnement, participe chaque jour à construire la sécurité environnementale. Présent sur les cinq continents, le groupe dépollue, décarbone et régénère les ressources à travers des solutions concrètes combinant ses expertises dans le domaine de l'eau, des déchets et de l'énergie.\n  \n  \nPartenaire de nombreux industriels et collectivités, l'Activité Recyclage & Valorisation, entité du groupe Veolia, a pour ambition de devenir le producteur de ressources renouvelables de référence en France. Nous proposons une gamme complète de solutions innovantes à toutes les étapes du cycle des déchets, de leur collecte à leur transformation et valorisation en matière et en énergie, grâce aux étapes de tri et de traitement.\n\nPoste\n\nRattaché(e) à l'équipe marketing opérationnel, vous serez amené(e) à contribuer à la mise en oeuvre des actions de communication et de support aux équipes commerciales.\n  \n  \nVos missions seront les suivantes :\n  \n  \n\n* Répondre aux demandes de création d'affiches et de supports de communication à partir de templates existants, dans le cadre de l'offre d'accompagnement au tri\n* Accompagner les équipes commerciales ",
+  "date_posted": "2026-12-20",
+  "contract": "Stage",
+  "source": "Indeed",
+  "lane_hint": "Transformation digitale",
   "first_seen": "2026-12-27",
   "last_seen": "2026-12-27",
   "score": 69,
@@ -1681,7 +1655,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 10,
+  "days_old": 8,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1700,13 +1674,38 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
+  "reasons": [
+   "Poste junior / stage",
+   "Marketing digital",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "54e4afeb2f91",
+  "title": "Marketing and Communications Intern - EMEA",
+  "company": "VERONICA BEARD",
+  "location": "Paris, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=ec0c8c4b0d8f81d2",
+  "description": "(English Version)\n\n**Overview:**\n\nVeronica Beard is seeking a motivated, detail-oriented and creative Marketing & Communications Intern to support the International Marketing team in executing a 360° omnichannel marketing strategy across EMEA. The internship offers hands-on exposure to luxury fashion marketing across retail, wholesale, digital, PR, events and community building.  \nYou will work day-to-day with the Marketing & Communications Coordinator, supporting her on all 360° projects as well as administrative tasks, and alongside the Vice President, Marketing – International.\n\n**Responsibilities:**\n\n  \n\n* Support retail and wholesale marketing activations across EMEA, including store openings, pop-ups, and in-store events.\n* Assist with the planning and execution of brand, press, influencer, and trade events, including guest lists, RSVPs, vendor coordination, gifting, and logistics.\n* Coordinate with regional PR agencies and support sample trafficking, showroom coordination, press requests, and coverage reporting.\n* Research local influencers, tastemakers, and community partners across key markets.\n* Support influencer seeding, gifting, event invitations, and performance track",
+  "date_posted": "2026-12-21",
+  "contract": "Stage",
+  "source": "Indeed",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 69,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [],
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1725,13 +1724,13 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1756,7 +1755,7 @@
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1775,13 +1774,13 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1806,7 +1805,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1831,7 +1830,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1856,7 +1855,7 @@
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1881,7 +1880,7 @@
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1906,7 +1905,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1925,13 +1924,13 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -1950,13 +1949,13 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -1975,13 +1974,13 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2000,13 +1999,13 @@
   "contract": "CDI",
   "source": "Indeed",
   "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2031,7 +2030,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2050,13 +2049,13 @@
   "contract": "CDI · Stage",
   "source": "Indeed",
   "lane_hint": "Data marketing & BI",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2081,7 +2080,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2100,13 +2099,13 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 69,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2131,7 +2130,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2156,7 +2155,7 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2181,10 +2180,85 @@
   "lane": "Data marketing & BI",
   "lane_color": "#f2c48d",
   "matched_skills": [],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "8aea18426e05",
+  "title": "Chargé de marketing (F/H) - stage",
+  "company": "AXA / France",
+  "location": "Nanterre, Île-de-France, France",
+  "url": "https://fr.indeed.com/viewjob?jk=b857d58fd8632dfa",
+  "description": "**Réf. de l'offre :** AXAFR\\_2026120078 **Localisation :** NANTERRE - 92 **Contrat :** Stage Dispositifs handicap **Société :** AXA France Télétravail (selon profil poste) **Expérience :** Etudiants / Jeunes diplômés **Salaire :** De 880 € à 1 949 € mensuels\n\n**VOTRE RÔLE ET VOS MISSIONS**\n------------------------------\n\nVous êtes passionné par le marketing digital et vous recherchez une expérience enrichissante ? Ne cherchez plus, nous avons l'opportunité de stage qu'il vous faut !\n  \nAu sein du pôle Marketing Digital de la Direction Client, Marque, Marketing et Expérience clients d'AXA France, nous recherchons un stagiaire motivé et passionné. Sous la responsabilité de votre tuteur, vos missions seront les suivantes :\n\n* Fournir aux réseaux de vente des outils et des supports pour qu’ils puissent agir localement et les mettre à jour régulièrement (campagnes emails, guide PLV, contenu pour les réseaux sociaux, vidéos, dispositifs pour organiser des rencontres clients...).\n* Contribuer à la conception des campagnes marketing avec des experts métier, du digital, de la data, de l’UX/UI, du média, de la PAO.\n* Analyser la performance des campagnes à la carte et faire des recommandatio",
+  "date_posted": "2026-12-24",
+  "contract": "Temps partiel · Stage",
+  "source": "Indeed",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 69,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [],
+  "days_old": 4,
+  "reasons": [
+   "Poste junior / stage",
+   "Marketing digital",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "6fc9ef5858ff",
+  "title": "Consultant en Transformation Digitale - Stage de fin d’études (H/F)",
+  "company": "Devoteam Digital Impulse",
+  "location": "Levallois-Perret, Île-de-France, France",
+  "url": "https://www.linkedin.com/jobs/view/4497302763",
+  "description": "",
+  "date_posted": "2026-12-24",
+  "contract": "",
+  "source": "Linkedin",
+  "lane_hint": "Transformation digitale",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "score": 69,
+  "lane": "Transformation digitale",
+  "lane_color": "#c9b8f0",
+  "matched_skills": [],
+  "days_old": 4,
+  "reasons": [
+   "Poste junior / stage",
+   "Transformation digitale",
+   "À Paris / IDF",
+   "Publié récemment"
+  ]
+ },
+ {
+  "id": "6aeb9526907d",
+  "title": "STAGE - Chargé de Campagnes Marketing Digital (F/H)",
+  "company": "Dassault Systèmes",
+  "location": "Vélizy-Villacoublay, Île-de-France, France",
+  "url": "https://www.linkedin.com/jobs/view/4482095366",
+  "description": "",
+  "date_posted": "2026-12-24",
+  "contract": "",
+  "source": "Linkedin",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "score": 69,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [],
+  "days_old": 4,
+  "reasons": [
+   "Poste junior / stage",
+   "Marketing digital",
    "À Paris / IDF",
    "Publié récemment"
   ]
@@ -2200,8 +2274,8 @@
   "contract": "CDI",
   "source": "Indeed",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 68,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
@@ -2210,7 +2284,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 16,
+  "days_old": 17,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -2239,7 +2313,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 26,
+  "days_old": 27,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2266,7 +2340,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 25,
+  "days_old": 26,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2293,7 +2367,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2320,7 +2394,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2347,7 +2421,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2374,7 +2448,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2401,7 +2475,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 24,
+  "days_old": 25,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2428,7 +2502,7 @@
   "matched_skills": [
    "Excel"
   ],
-  "days_old": 23,
+  "days_old": 24,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2455,7 +2529,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 23,
+  "days_old": 24,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2482,7 +2556,7 @@
   "matched_skills": [
    "SQL"
   ],
-  "days_old": 23,
+  "days_old": 24,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2509,7 +2583,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 23,
+  "days_old": 24,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2528,15 +2602,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 20,
+  "days_old": 21,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2563,7 +2637,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 19,
+  "days_old": 20,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2582,15 +2656,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 19,
+  "days_old": 20,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2617,7 +2691,7 @@
   "matched_skills": [
    "SQL"
   ],
-  "days_old": 18,
+  "days_old": 19,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2636,15 +2710,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 18,
+  "days_old": 19,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2671,7 +2745,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 18,
+  "days_old": 19,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2690,15 +2764,15 @@
   "contract": "Stage",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 17,
+  "days_old": 18,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2725,7 +2799,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 16,
+  "days_old": 17,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2744,15 +2818,15 @@
   "contract": "CDI",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 16,
+  "days_old": 17,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2779,7 +2853,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 16,
+  "days_old": 17,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2806,7 +2880,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 16,
+  "days_old": 17,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2825,15 +2899,15 @@
   "contract": "CDI",
   "source": "Indeed",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [
    "organisation"
   ],
-  "days_old": 15,
+  "days_old": 16,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -2861,7 +2935,7 @@
    "communication",
    "organisation"
   ],
-  "days_old": 11,
+  "days_old": 12,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -2881,8 +2955,8 @@
   "contract": "CDI",
   "source": "Indeed",
   "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Marketing digital",
   "lane_color": "#f7a8c4",
@@ -2890,41 +2964,13 @@
    "communication",
    "organisation"
   ],
-  "days_old": 9,
+  "days_old": 10,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
    "communication",
    "organisation",
    "À Paris / IDF"
-  ]
- },
- {
-  "id": "40960b3f7a43",
-  "title": "Stagiaire en communication et commercial en évènementiel H/F",
-  "company": "LOCA EVENT",
-  "location": "Villeparisis, Île-de-France, France",
-  "url": "https://fr.indeed.com/viewjob?jk=dffa0b6aaccde81d",
-  "description": "Dans le cadre de la mise en place de nos évènements LOCA EVENT nous cherchons une personne créative et motivée pour nous assister sur les missions de communication et commercial :\n\nVos missions :\n\n- Création de visuels\n\n- Développement des réseaux sociaux (Facebook, Instagram, Linkedin, Tik Tok)\n\n- Rédaction de contenu\n\n- Développer un réseau de partenaires\n\n- Mise en place d'évènement\n\n- Animation & coordination\n\nType d'emploi : Stage\n\nDurée du contrat : 2 mois\n\nAvantages :\n\n* Horaires flexibles\n* Travail à domicile\n\nProgrammation :\n\n* Du lundi au vendredi\n* Horaires flexibles\n\nLieu du poste : Hybrid remote (77270 Villeparisis)\n\n**Modifier l'emploi**\n\nSuspendue\n\n**Afficher la page emploi publique**\n\nType d'emploi : Stage\n\nRémunération : 1 732,50€ à 3 444,28€ par mois\n\nAvantages :\n\n* Flextime\n\nLieu du poste : Télétravail hybride (77270 Villeparisis)",
-  "date_posted": "2026-12-20",
-  "contract": "Stage",
-  "source": "Indeed",
-  "lane_hint": "Marketing digital",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 67,
-  "lane": "Marketing digital",
-  "lane_color": "#f7a8c4",
-  "matched_skills": [
-   "communication"
-  ],
-  "days_old": 7,
-  "reasons": [
-   "Poste junior / stage",
-   "Marketing digital",
-   "communication",
-   "À Paris / IDF",
-   "Publié récemment"
   ]
  },
  {
@@ -2946,7 +2992,7 @@
   "matched_skills": [
    "Brevo"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Data marketing & BI",
@@ -2974,7 +3020,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 6,
+  "days_old": 7,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3002,7 +3048,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3030,7 +3076,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3058,7 +3104,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3086,7 +3132,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3106,15 +3152,15 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [
    "communication"
   ],
-  "days_old": 5,
+  "days_old": 6,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
@@ -3142,7 +3188,7 @@
   "matched_skills": [
    "esprit d'analyse"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3170,7 +3216,7 @@
   "matched_skills": [
    "communication"
   ],
-  "days_old": 4,
+  "days_old": 5,
   "reasons": [
    "Poste junior / stage",
    "Marketing digital",
@@ -3180,26 +3226,29 @@
   ]
  },
  {
-  "id": "20a5253a7b95",
-  "title": "STAGE - Assistant Product Owner IA Retail (H/F)",
-  "company": "Hermès",
-  "location": "Pantin, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4488398593",
+  "id": "87dc12490ec2",
+  "title": "Stage - Assistant·e chargé·e de communication",
+  "company": "Publicis Conseil",
+  "location": "Paris, Île-de-France, France",
+  "url": "https://www.linkedin.com/jobs/view/4504989729",
   "description": "",
   "date_posted": "2026-12-24",
   "contract": "",
   "source": "Linkedin",
-  "lane_hint": "Product management",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "lane_hint": "Marketing digital",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
   "score": 67,
-  "lane": "Product management",
-  "lane_color": "#9fd4c4",
-  "matched_skills": [],
-  "days_old": 3,
+  "lane": "Marketing digital",
+  "lane_color": "#f7a8c4",
+  "matched_skills": [
+   "communication"
+  ],
+  "days_old": 4,
   "reasons": [
    "Poste junior / stage",
-   "Product management",
+   "Marketing digital",
+   "communication",
    "À Paris / IDF",
    "Publié récemment"
   ]
@@ -3215,67 +3264,18 @@
   "contract": "",
   "source": "Linkedin",
   "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
   "score": 67,
   "lane": "Transformation digitale",
   "lane_color": "#c9b8f0",
   "matched_skills": [],
-  "days_old": 2,
+  "days_old": 3,
   "reasons": [
    "Poste junior / stage",
    "Transformation digitale",
    "À Paris / IDF",
    "Publié récemment"
-  ]
- },
- {
-  "id": "55f0534c5636",
-  "title": "Stage – Assistant.e Chef.fe de Produit Beauté (F/H) – Juillet 2027",
-  "company": "Louis Vuitton",
-  "location": "Paris, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4506387410",
-  "description": "",
-  "date_posted": "2026-12-26",
-  "contract": "",
-  "source": "Linkedin",
-  "lane_hint": "Product management",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "score": 67,
-  "lane": "Product management",
-  "lane_color": "#9fd4c4",
-  "matched_skills": [],
-  "days_old": 1,
-  "reasons": [
-   "Poste junior / stage",
-   "Product management",
-   "À Paris / IDF",
-   "Publié récemment"
-  ]
- },
- {
-  "id": "2f65b33bd399",
-  "title": "Consultante / Consultant Transformation Digitale IT - Stage",
-  "company": "Capgemini Invent",
-  "location": "Issy-les-Moulineaux, Île-de-France, France",
-  "url": "https://www.linkedin.com/jobs/view/4472474140",
-  "description": "",
-  "date_posted": "2026-12-14",
-  "contract": "",
-  "source": "Linkedin",
-  "lane_hint": "Transformation digitale",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
-  "score": 66,
-  "lane": "Transformation digitale",
-  "lane_color": "#c9b8f0",
-  "matched_skills": [],
-  "days_old": 13,
-  "reasons": [
-   "Poste junior / stage",
-   "Transformation digitale",
-   "À Paris / IDF"
   ]
  }
 ]
